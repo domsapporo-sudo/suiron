@@ -1,19 +1,17 @@
-# ネタ帳 2026-11-29
+# ネタ帳 2026-11-30
 
-フィード 34本成功 / 5本失敗　記事 767件
+フィード 34本成功 / 5本失敗　記事 757件
 
 > ここから引用しないこと。リンク先の一次情報にあたって、自分の言葉で書く。
 
 ## 複数の情報源が扱っている記事（取材候補）
 
-- **2媒体** [さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定](https://www.publickey1.jp/blog/26/aiai_1.html)
+- **2媒体** [MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表](https://www.publickey1.jp/blog/26/mcp39.html)
+  　`b.hatena.ne.jp / publickey1.jp`
+- **2媒体** [ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に](https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html)
   　`b.hatena.ne.jp / publickey1.jp`
 - **2媒体** [DHH氏が開発する「Omarchy 4.5」リリース。一般的なマルチウィンドウをサポート。最速7秒で導入、Appleシリコン対応、Webアプリ版MS Office用ランチャーなど新機能](https://www.publickey1.jp/blog/26/dhhomarchy_457applewebms_office.html)
   　`b.hatena.ne.jp / publickey1.jp`
-- **2媒体** [【Win11新機能】もうインストールメディアは不要？ Windows 11「クラウドリビルド」のメリットと落とし穴](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news020.html)
-  　`atmarkit.itmedia.co.jp / b.hatena.ne.jp`
-- **2媒体** [脱メインフレームの“本丸”はコードではない AIが苦戦する「40年物のデータ移行」](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news019.html)
-  　`atmarkit.itmedia.co.jp / b.hatena.ne.jp`
 - **2媒体** [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
   　`b.hatena.ne.jp / hnrss.org`
 
@@ -24,28 +22,28 @@
 | google | 9 |
 | gemini | 7 |
 | claude | 6 |
+| build | 5 |
 | agents | 5 |
-| agent | 5 |
-| guide | 5 |
-| apple | 5 |
+| cloud | 5 |
 | human | 5 |
-| chatgpt | 5 |
 | openai | 5 |
-| oss | 5 |
+| 時代 | 5 |
 | introducing | 4 |
-| frontier | 4 |
 | face | 4 |
 | generation | 4 |
 | software | 4 |
 | decisions | 4 |
+| apple | 4 |
 | aws | 4 |
+| search | 4 |
 | work | 4 |
+| help | 4 |
 | intelligence | 4 |
 | built | 4 |
+| skills | 4 |
 | security | 4 |
-| mcp | 4 |
-| cli | 4 |
-| fde | 4 |
+| chatgpt | 4 |
+| web | 4 |
 
 ## 新着（情報源ごとに5件まで）
 
@@ -57,18 +55,18 @@
 - [AIマーケティングとは？種類・活用分野10選と企業事例をわかりやすく解説](https://ainow.ai/2026/11/20/278551/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2583%259e%25e3%2583%25bc%25e3%2582%25b1%25e3%2583%2586%25e3%2582%25a3%25e3%2583%25b3%25e3%2582%25b0%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e7%25a8%25ae%25e9%25a1%259e%25e3%2583%25bb%25e6%25b4%25bb%25e7%2594%25a8%25e5%2588%2586%25e9%2587%258e10%25e9%2581%25b8%25e3%2581%25a8%25e4%25bc%2581%25e6%25a5%25ad)
 
 ### atmarkit.itmedia.co.jp
-- [「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方](https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html)
-- [「パスワード管理ツール」の安全性を揺るがす6つのリスク、ESETが指摘](https://atmarkit.itmedia.co.jp/ait/articles/2611/28/news006.html)
-- [「会員を識別し終えたクレカ番号、全16桁放置」「レガシーシステム闇仕様」 現場を襲う運用・技術・人の負債](https://atmarkit.itmedia.co.jp/ait/articles/2611/28/news007.html)
-- [従業員家族もマルウェア感染の入り口に 約5億件の分析で判明、情シスが促すべき3つの対策](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news044.html)
-- [「ITパスポート試験、合格の意味は」 合格者の7割が総学習たった100時間未満、どう学んだ？](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news040.html)
+- [データサイエンティストでも機械学習エンジニアでもない、サイバーエージェントが新たに新卒採用する“2つのエンジニア”とは？](https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news016.html)
+- [「まだPRで疲弊してるの？」 1日3万の変更をさばくAnthropicが明かす、差し戻し40％減のコードレビュー術](https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news027.html)
+- [ベンダー丸投げの「江戸の情シス」は淘汰される AI時代に捨てるべき17の古い常識](https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news015.html)
+- [エンジニアの生産性は「1年で4倍、トップは50倍」に差が開く――サブスク経済の提唱者が見るAI時代の働き方](https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news003.html)
+- [「スマホ200台＋PHS1010台」で病院DX 武蔵野赤十字病院が選んだ“ハイブリッド通信基盤”](https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news007.html)
 
 ### b.hatena.ne.jp
+- [OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある](https://gigazine.net/news/20261130-openai-cost-control-mode/)
+- [「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる](https://togetter.com/li/2776191)
 - [価格.comのAI駆動による全面刷新の現在地と振り返り](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41)
 - [なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ](https://kei-1010.hatenablog.com/entry/2026/11/27/133416)
 - [AIがゼロから設計した新しいCPU「Frostbite」が従来型CPUの4.59倍の電力効率を示す](https://gigazine.net/news/20261126-frostbite-cpu/)
-- [MetaのAIエージェント Museを1ヶ月使い倒してわかったこと | kinoko dev](https://dev.sin5d.com/meta-muse-usage)
-- [「AI検索に電話番号が……」鳴りやまぬコールセンター バッファローは壊れた「顧客導線」をどう改善した？](https://www.itmedia.co.jp/business/articles/2611/26/news015.html)
 
 ### blog.google
 - [How Gemini is changing the game for Golden State's organization and fans.](https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/)
@@ -92,11 +90,11 @@
 - [Maintainers don’t need more AI bug reports. They need fixes.](https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/)
 
 ### hnrss.org
+- [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
+- [Character.ai Bankruptcy Auctions 21M Users' Private Conversations](https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/)
 - [If AI takes every job who will buy things?](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
 - [AI Isn't That Dangerous](https://www.verysane.ai/p/ai-isnt-that-dangerous)
 - [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI)
-- [Woman evicted after landlord's AI assistant told her she could delay rent](https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai)
-- [Prospero: Bloat-free, native AI coding harness with ImGui](https://github.com/skeeto/prospero)
 
 ### huggingface.co
 - [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
@@ -106,11 +104,11 @@
 - [Where scientists draw the line on AI agents](https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents)
 
 ### news.google.com
-- [「生成AIが止まる日」への備え、企業の急務 中崎尚弁護士に聞く - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQWQ5dC1UWktjbEtzUXBKWkhJdW5fSHN6d3AwQWVMdTBWbnZWZ2xwdHhoenY0YUM3ekxLdXQ5V1F3RzQybkxWbmxJMXliRXJGeTBaMEdIZVZxazliZEdfYm9RR3F5YWY2cFRWcA?oc=5)
-- [「人間に指示を出すより楽」生成AIを“パシリにして”25歳で年収2000万円、Geminiの勧めでタイに移住…若き女性経営者が“従業員を雇わないワケ” - 文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56cjE2TXFnemNTWmtvZHJZTkJSNnRObXZUblk0Y2R2SmVTUkpzemRrcDZuMHFmRXpxZ1BOckZiOHdMM1lwYmRjQXAxbw?oc=5)
-- [楽天証券の情報漏えいに〝生成AIが追い打ちをかける〟 詐欺の準備期間は数か月から数日に短縮される - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUl1TkFORmM0VW1OWTVBZkkzZFE4Q2Zqd0dtY0VpeWhnZW9BQUI5WVRtNUhJdXlYZ0w5YmNBdkVIMjMwQmJyempObDhwcFM2YjR3el9Rd1VnTmRtSVN6M0hFYUx5eEhvak80MjBIZmZrZXZqQmhQWHlsOFpDeDZmbm1BYUdaRFkx?oc=5)
-- [若者が就活本音トーク！「生成ＡＩがフィルター」「採用ページの更新頻度」…長岡商工会議所でセミナー - 新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sb0NEYmxVS3FiSW05VE85OGlOTXhvYXBQRUhVTVRCWl9peXdBdjl5SGVxempyM3ljZF9wcl9sV3FXUkl3dlpGeGRvNFdyQ2dFS2ZlVWMtVGpfNWVfa0E?oc=5)
-- [釧路の小学生 生成AIも利用し企業のPR動画制作に挑戦 - 北海道新聞デジタル](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LSVRkb2tPejZYSlViOEczd3JVMENtUVdXYnMyS05XNVUxM0JUVi1ndjJtaWQ1eEV6Qlc4MzVJSlE2RXpzUGNlTXBQeEVkbjE1YUx5VkFTc1hlUQ?oc=5)
+- [生成AI登場で人員増えた部門、減った部門は？ デロイト調査 - ITmedia](https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRFMzRkFadkx6QzZMQzBYcjZhLWRxaFJmWTU2cDBUaUpLSElQdWwwRmNoMFEtMmJxMy1lbWdaUElzLXhSREY2VGVKRnFRTF9yckpjWXJ3SU1KTEpvMGNUdkhuWXhndjRsem5aWA?oc=5)
+- [NVIDIAが画像生成AI「Nemotron-Labs-Image-30B-A3B」を公開、拡散モデルではなく自己回帰モデルを採用しハーネスと組み合わせてGPT-Image-2超えを達成 - GIGAZINE](https://news.google.com/rss/articles/CBMicEFVX3lxTE1TV0c0bmdyTW9KTkZiZGVWMGlSVGlSMnRQdkNsMy05RkRyMzNCMUdUOTVDZUh2NzdVUGc0QmRSM3pNcTJMbld6Y2EwMDZUUVFTclNmM1hwcTZXMlF3dF9IbFhMZlV6RGVqTEtfTDJGdmg?oc=5)
+- [生成AIがBtoB製品の比較ツールに マーケターの36％が「難しくなった」と回答／メディックス調べ (1/2) - MarkeZine](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQMDhjakVDbTNWYUlWV2pPNlFlY0lBaGp5N3N6S2hPQmh1N1gxNk92eVM4QTFJeDlhRGJPOG5wcXVYR2tzOXdVX0w3X3FtSDg?oc=5)
+- [生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5)
+- [情報漏えい後に怖いのは生成AIが作る偽メール。個人が同じ技術に明細を読ませて不正利用を見つける手順 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUZZai1Wa0tFOWhoVGE4X1JfZjRyTUNma2R1NmUydVRiV1c3V1VCbUoyeWxKcEUzSnpYVF84UWQxUXlENFU1OHkyazBNa3JvUzBHdnJHellJTkotWXJLcHZuWW95VGxaeS1oUklkNDd2TXF3SGZKSHhrWndoZnRaMkttdVc3cTU2?oc=5)
 
 ### openai.com
 - [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
@@ -120,25 +118,25 @@
 - [Clay helps sales teams win with Codex and ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)
 
 ### publickey1.jp
+- [MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表](https://www.publickey1.jp/blog/26/mcp39.html)
+- [ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に](https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html)
 - [さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」](https://www.publickey1.jp/blog/26/post_311.html)
 - [さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表](https://www.publickey1.jp/blog/26/post_310.html)
 - [さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定](https://www.publickey1.jp/blog/26/aiai_1.html)
-- [さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表](https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html)
-- [MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供](https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html)
 
 ### qiita.com
-- [2026年11月29日 今日のQiitaトレンド記事をポッドキャストで聴こう！](https://qiita.com/ennagara128/items/439cd8e8637becfb34b9)
-- [Antigravity CLI のカスタム agent が利用枠を 4 倍消費など、11/29 の AI ニュース](https://qiita.com/xdaily/items/0f5a2987a13aa82d9735)
-- [社内サポートよりも、AI さんのほうが信頼できるようになりつつある](https://qiita.com/baku2san/items/1f7908674d548d5ef4e7)
-- [非IT公務員が1年で20リポジトリ作った生存戦略 — プロンプトエンジニアリングで開発者になる](https://qiita.com/fukukei23/items/f34d55dcd7d3c695d37e)
-- [LLMのハルシネーションを低減するアーキテクチャパターンとPython実装例](https://qiita.com/blinkgroup_jp/items/8178938cb84971835ef9)
+- [今週の AI 技術書：新刊 5 冊・近日発売 3 冊（11/30）](https://qiita.com/ai_shinkan/items/d80eaf345d0086abdf8c)
+- [あえて抽象度を下げる技術選定](https://qiita.com/maskot1977/items/b093bdbc46fa20fa1b7f)
+- [grill-me でAI フレンドリーな spec をつくる](https://qiita.com/KentaYoshimura/items/11a2b485b8f8e71bdbbf)
+- [AIに『何を覚えさせるか』と『何を思い出させるか』― 自作チャットツールの設計思想](https://qiita.com/AyakaSukegawa/items/a83faca1240f56c4b082)
+- [OpenCode GoとBeam FreeをOSS開発で使ってみた感想](https://qiita.com/loach/items/5080b8b50a476ad6dfb0)
 
 ### techcrunch.com
-- [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
-- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
-- [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
+- [India’s Astrobase raises $75M to build SpaceX-style reusable rockets](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
+- [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)
+- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+- [Is the newsletter business slowing down?](https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/)
+- [SpaceX denies that Starlink was used by Iranian military against U.S.](https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
 
 ### technologyreview.com
 - [The Download: Innovators Under 35 nominations are open, and a bionic window into the mind](https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/)
@@ -148,25 +146,25 @@
 - [The next generation of bionic hands is here—and they can feel](https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/)
 
 ### theverge.com
-- [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
-- [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)
-- [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday)
-- [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look)
-- [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale)
+- [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
+- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
+- [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review)
+- [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday)
+- [RuneScape breached, dev says change your password ASAP](https://www.theverge.com/tech/1045947/runescape-breach)
 
 ### wired.jp
+- [XREAL AURAレビュー：VRヘッドセットより格段に快適なXRグラス。惜しいのは操作性](https://wired.jp/review/xreal-aura/)
+- [AI時代、子どもたちは何をどう学ぶべきなのか？](https://wired.jp/article/what-should-children-learn-without-ai/)
+- [月の水氷や土壌を資源に。中国の研究チームが開発ロードマップを提案](https://wired.jp/article/china-lunar-resource-development-roadmap-2050/)
+- [【まもなく本セール！】Amazonブラックフライデー2026 おすすめ目玉商品226選＆攻略法](https://wired.jp/article/amazon-blackfriday-2026-preparation-3/)
 - [フェラーリは東京・六本木で誰の欲望に火をつけたのか](https://wired.jp/article/ferrari-festival-tokyo-2026/)
-- [小惑星の衝突から地球を守るには？ 探査機「Hera」が検証する軌道変更技術](https://wired.jp/article/a-space-probe-returns-to-astroids-where-nasa-tested-planetary-defense-systems/)
-- [人間が一日に話す言葉の数は年々減っている｜研究結果](https://wired.jp/article/sz-what-scientists-learned-by-eavesdropping-on-thousands-of-people/)
-- [『GTA6』は、バードウォッチャーにとっての楽園だった](https://wired.jp/article/gta-vi-birders-paradise/)
-- [アシックス × ヘラルボニー、草野絵美展ほか──編集部が注目する5つのトピック【WIRED INSIDER】](https://wired.jp/article/insider-asics-heralbony-yuimanakazato-fancl-emikusano-shiro/)
 
 ### xtech.nikkei.com
-- [相次ぐ情報漏洩の裏に「A2B攻撃」](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800012/111700346/)
-- [企業に迫るOSS危機](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800013/111700109/)
-- [感情分析アプリを実装、結果をExcelに出力しよう](https://xtech.nikkei.com/atcl/nxt/column/18/03796/101400004/)
-- [米量子クオンティニュアムCEO、研究・供給網で「日本との連携が不可欠」](https://xtech.nikkei.com/atcl/nxt/column/18/03556/111800014/)
-- [マルウエア解析を効率化する勘所、ファイルや開発言語でツールを使い分ける](https://xtech.nikkei.com/atcl/nxt/column/18/02805/111800035/)
+- [Containerlabでつくるネットワークラボ](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/111700262/111700001/)
+- [GMOが不正アクセス被害の会見](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800012/111700348/)
+- [パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ](https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600011/)
+- [長期脱炭素電源オークションのルール変更に注意、2027年1月に第4回入札](https://xtech.nikkei.com/atcl/nxt/column/18/02421/112400139/)
+- [ハッキングでサプライヤー大騒ぎ、どうするセキュリティー対策](https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00168/00020/)
 
 ### yoshikazunomori.com
 - [レストランのホームページに必要な要素とは?集客につながる構成・デザイン・費用を初心者向けにやさしく解説](https://yoshikazunomori.com/blog/digitalmarketing/restaurant-homepage/)
@@ -176,8 +174,8 @@
 - [インスタのトライアルリールとは？やり方と企業が試し投稿を生かすコツ](https://yoshikazunomori.com/blog/digitalmarketing/instagram-trial-reels/)
 
 ### zenn.dev
-- [n8nとAntigravityスキルで実現する、事実と感情を融合したブログ自動生成パイプライン](https://zenn.dev/nuns_hanne/articles/reiko-2026-11-05-n8n-antigravity-blog-pipeline)
-- [さくらのVPSとAI Engineで、Issueからステージング反映まで自動化する小さなソフトウェアファクトリーを作って動かしてみた](https://zenn.dev/coxlessspcond/articles/75a54599f10884)
-- [AIエージェント『Muse』に5つの作業を任せて分かった、権限設計と人間が確認すべきこと](https://zenn.dev/jota590/articles/5f7be0d4cd293a)
-- [自動化を小さく始める — AIエージェントに任せてよい仕事・いけない仕事の見分け方](https://zenn.dev/temanashi_kobo/articles/e08e0937e18c9c)
-- [コミットの prefix をノートの3層に揃えた — 履歴を読むのは自分ではなく AI だから](https://zenn.dev/tomnotelog/articles/commit-convention-mirrors-architecture-layers)
+- [リーマン予想のLean形式検証とは？Claudeと独立証明チェッカーの仕組み](https://zenn.dev/sponge841841/articles/2026-11-22-lean-riemann-hypothesis-verification)
+- [Claude Codeのクラウド定期実行・13回の実行記録：「成功なのに成果0件」など5つの学び](https://zenn.dev/sometools_lab/articles/claude-code-cloud-routine-13-runs)
+- [ダンステンプレートから始めるか、自分で撮った参考クリップから始めるか](https://zenn.dev/harrisgu_mt/articles/ce399c01cd6225)
+- [深夜のサブスク更改でツール依存に絶望し、10社のAIを束ねる農園ハーネス『agent-trunk』を1週間で作った（54 PR実測つき）](https://zenn.dev/cityth/articles/2026-11-agent-trunk-product-intro)
+- [プロンプトで書けない「動き」を参考動画で指定する：AI動画ツール3つの比較メモ](https://zenn.dev/harrisgu_ai/articles/afe90091c7d88d)
