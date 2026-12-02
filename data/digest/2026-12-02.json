@@ -1,0 +1,3114 @@
+{
+  "date": "2026-12-02",
+  "feeds_ok": 26,
+  "feeds_failed": 13,
+  "entries": [
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/servicenow-ai/eva-bench-goes-multilingual"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "link": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/nvidia/autofa"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/arm/edge-ai-in-wonderland"
+    },
+    {
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "link": "https://huggingface.co/blog/video-trainium3",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/video-trainium3"
+    },
+    {
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    },
+    {
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "link": "https://huggingface.co/blog/training-swarms",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/training-swarms"
+    },
+    {
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
+    },
+    {
+      "title": "How to build and maintain an agentic evaluation",
+      "link": "https://huggingface.co/blog/agentic-evals",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/agentic-evals"
+    },
+    {
+      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "link": "https://huggingface.co/blog/inkling2mini",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/inkling2mini"
+    },
+    {
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "link": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/harness-adapters-at-scale"
+    },
+    {
+      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+      "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/radixark/daisyrose-27b-pushing-the-frontier-of-post-trainin"
+    },
+    {
+      "title": "Why your fine-tuning job takes longer than the FLOPs say",
+      "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/dharma-ai/predicting-fine-tuning-time"
+    },
+    {
+      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+      "link": "https://huggingface.co/blog/moe-expert-streaming",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/moe-expert-streaming"
+    },
+    {
+      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+      "link": "https://huggingface.co/blog/rumble-2-flash",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/rumble-2-flash"
+    },
+    {
+      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+      "link": "https://huggingface.co/blog/openrouter",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/openrouter"
+    },
+    {
+      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+      "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
+    },
+    {
+      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+      "link": "https://huggingface.co/blog/3d-lora-finetuning",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/3d-lora-finetuning"
+    },
+    {
+      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+      "link": "https://huggingface.co/blog/qvac/botpsy",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/qvac/botpsy"
+    },
+    {
+      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+      "link": "https://huggingface.co/blog/token-pooling",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/token-pooling"
+    },
+    {
+      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+      "link": "https://huggingface.co/blog/hub-gcp-marketplace",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/hub-gcp-marketplace"
+    },
+    {
+      "title": "Decision Models in Hugging Face",
+      "link": "https://huggingface.co/blog/decision",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/decision"
+    },
+    {
+      "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+      "link": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/amazon/higher-order-pruning-experts"
+    },
+    {
+      "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+      "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/open-asr-leaderboard-liva"
+    },
+    {
+      "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+      "link": "https://huggingface.co/blog/phonon-tts",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/phonon-tts"
+    },
+    {
+      "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+      "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/dharma-ai/dharma-field-extractor"
+    },
+    {
+      "title": "Palette: teaching a small model to build decks in your design language",
+      "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/ibm-research/palette-deck-building"
+    },
+    {
+      "title": "CWE-bench v2: More coverage, quality, and transparency",
+      "link": "https://huggingface.co/blog/cwe-bench",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/cwe-bench"
+    },
+    {
+      "title": "Transformers Model Integration Contracts",
+      "link": "https://huggingface.co/blog/transformers-mic",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/transformers-mic"
+    },
+    {
+      "title": "Granite Switch 4.1.1 — Update models like you update software",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1"
+    },
+    {
+      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+      "link": "https://huggingface.co/blog/announcing-project-protostar",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/announcing-project-protostar"
+    },
+    {
+      "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+      "link": "https://huggingface.co/blog/mistral-large4",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/mistral-large4"
+    },
+    {
+      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+      "link": "https://huggingface.co/blog/anydecisionmodel",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/anydecisionmodel"
+    },
+    {
+      "title": "Build specialized multimodal models with LFM3",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/liquidai/lfm3"
+    },
+    {
+      "title": "Does Your Model Run on AWS Trainium? Look It Up",
+      "link": "https://huggingface.co/blog/torch-neuronx-model-support",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/torch-neuronx-model-support"
+    },
+    {
+      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+      "link": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/microsoft/thinkingbox-training"
+    },
+    {
+      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+      "link": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+      "source": "huggingface.co",
+      "norm": "https://huggingface.co/blog/dharma-ai/vocabx-vocabulary-specialization"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "blog.google",
+      "norm": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+    },
+    {
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "source": "blog.google",
+      "norm": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state"
+    },
+    {
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "source": "blog.google",
+      "norm": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps"
+    },
+    {
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval"
+    },
+    {
+      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson"
+    },
+    {
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices"
+    },
+    {
+      "title": "Put Gemini to work for you",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features"
+    },
+    {
+      "title": "New Ask Maps features to help with holiday travel and prep",
+      "link": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+      "source": "blog.google",
+      "norm": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026"
+    },
+    {
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "source": "blog.google",
+      "norm": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade"
+    },
+    {
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api"
+    },
+    {
+      "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop"
+    },
+    {
+      "title": "Experience the art and legacy of Dr. Esther Mahlangu",
+      "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
+      "source": "blog.google",
+      "norm": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu"
+    },
+    {
+      "title": "Gemini Intelligence: New features, on more devices",
+      "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+      "source": "blog.google",
+      "norm": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices"
+    },
+    {
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+      "link": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "source": "blog.google",
+      "norm": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration"
+    },
+    {
+      "title": "Google Cloud launches Gemini for healthcare.",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare"
+    },
+    {
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash"
+    },
+    {
+      "title": "The latest AI news we announced in October 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
+      "source": "blog.google",
+      "norm": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026"
+    },
+    {
+      "title": "Our newest AI Quest: Mapping the human brain",
+      "link": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
+      "source": "blog.google",
+      "norm": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks"
+    },
+    {
+      "title": "Southeast Asia’s digital economy to hit $368 billion",
+      "link": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
+      "source": "blog.google",
+      "norm": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026"
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
+    },
+    {
+      "title": "Art of play in the age of AI",
+      "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai"
+    },
+    {
+      "title": "How to choose the next safe step in application modernization",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization"
+    },
+    {
+      "title": "These are the gifts developers will actually want",
+      "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want"
+    },
+    {
+      "title": "The best things in open source are built together",
+      "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together"
+    },
+    {
+      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes"
+    },
+    {
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices"
+    },
+    {
+      "title": "GitHub availability report: October 2026",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026"
+    },
+    {
+      "title": "Build once, run on any agent: A practical guide to agent skills",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "source": "github.blog",
+      "norm": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    },
+    {
+      "title": "Searching for distant planets with Astra",
+      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/searching-for-distant-planets-with-astra"
+    },
+    {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "link": "https://openai.com/business/customer-stories/ifood",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/ifood"
+    },
+    {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/clay-plugins-openai"
+    },
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/intentful-dots"
+    },
+    {
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "link": "https://openai.com/index/introducing-shirudo",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/introducing-shirudo"
+    },
+    {
+      "title": "Connected intelligence for in-house legal",
+      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+    },
+    {
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+    },
+    {
+      "title": "Perplexity and Intelligence",
+      "link": "https://openai.com/index/perplexity-and-intelligence",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/perplexity-and-intelligence"
+    },
+    {
+      "title": "Combatting adversarial distillation",
+      "link": "https://openai.com/index/combatting-adversarial-distillation",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/combatting-adversarial-distillation"
+    },
+    {
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "link": "https://openai.com/business/customer-stories/hebbia",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/hebbia"
+    },
+    {
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "link": "https://openai.com/index/introducing-medchembench",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/introducing-medchembench"
+    },
+    {
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+    },
+    {
+      "title": "Deploying Daybreak Red",
+      "link": "https://openai.com/business/learn/deploying-daybreak-red",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/learn/deploying-daybreak-red"
+    },
+    {
+      "title": "See PR scans in action",
+      "link": "https://openai.com/business/learn/pr-scans-demo",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/learn/pr-scans-demo"
+    },
+    {
+      "title": "Get started with Daybreak Blue",
+      "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
+    },
+    {
+      "title": "Explore the Codex Security Plugin",
+      "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/learn/codex-security-plugin-demo"
+    },
+    {
+      "title": "The Silent Consensus",
+      "link": "https://openai.com/index/the-silent-consensus",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/the-silent-consensus"
+    },
+    {
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "link": "https://openai.com/business/customer-stories/sumitomo-life",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/sumitomo-life"
+    },
+    {
+      "title": "Research acceleration: The jagged frontier",
+      "link": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/research-acceleration-jagged-frontier"
+    },
+    {
+      "title": "Inside the Codex sandbox",
+      "link": "https://openai.com/index/inside-the-codex-sandbox",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/inside-the-codex-sandbox"
+    },
+    {
+      "title": "Managing frontier AI risk: From training to deployment",
+      "link": "https://openai.com/index/managing-frontier-ai-risk",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/managing-frontier-ai-risk"
+    },
+    {
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership"
+    },
+    {
+      "title": "Advancing chip design with OpenAI models",
+      "link": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/advancing-chip-design-with-our-models"
+    },
+    {
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+    },
+    {
+      "title": "Strengthening NATO and allied cyber defenses with AI",
+      "link": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
+    },
+    {
+      "title": "Introducing ChatGPT for Sales",
+      "link": "https://openai.com/index/introducing-chatgpt-for-sales",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/introducing-chatgpt-for-sales"
+    },
+    {
+      "title": "Introducing OpenAI for Chile",
+      "link": "https://openai.com/index/introducing-openai-for-chile",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/introducing-openai-for-chile"
+    },
+    {
+      "title": "Astra for Law leads in legal intelligence",
+      "link": "https://openai.com/index/astra-law-6-2",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/astra-law-6-2"
+    },
+    {
+      "title": "Broadening access to AI for scientists",
+      "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+    },
+    {
+      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+      "link": "https://openai.com/index/strengthening-online-child-safety",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/strengthening-online-child-safety"
+    },
+    {
+      "title": "Science at the Frontier: How scientists use ChatGPT",
+      "link": "https://openai.com/index/science-at-the-frontier",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/science-at-the-frontier"
+    },
+    {
+      "title": "How Revolut raises ambition without lowering the bar",
+      "link": "https://openai.com/business/customer-stories/revolut",
+      "source": "openai.com",
+      "norm": "https://openai.com/business/customer-stories/revolut"
+    },
+    {
+      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+      "link": "https://openai.com/index/lvmh-media-division-partnership",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/lvmh-media-division-partnership"
+    },
+    {
+      "title": "Our first phase of embedded assessments",
+      "link": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+      "source": "openai.com",
+      "norm": "https://openai.com/index/our-first-phase-of-embedded-assessments"
+    },
+    {
+      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "link": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html"
+    },
+    {
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "link": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html"
+    },
+    {
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html"
+    },
+    {
+      "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+      "link": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html"
+    },
+    {
+      "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+      "link": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html"
+    },
+    {
+      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+      "link": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html"
+    },
+    {
+      "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+      "link": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html"
+    },
+    {
+      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "link": "https://www.publickey1.jp/blog/26/mcp39.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/mcp39.html"
+    },
+    {
+      "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+      "link": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html"
+    },
+    {
+      "title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
+      "link": "https://www.publickey1.jp/blog/26/post_311.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/post_311.html"
+    },
+    {
+      "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
+      "link": "https://www.publickey1.jp/blog/26/post_310.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/post_310.html"
+    },
+    {
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
+      "link": "https://www.publickey1.jp/blog/26/aiai_1.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/aiai_1.html"
+    },
+    {
+      "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
+      "link": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html"
+    },
+    {
+      "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
+      "link": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html"
+    },
+    {
+      "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース",
+      "link": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
+      "source": "publickey1.jp",
+      "norm": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html"
+    },
+    {
+      "title": "AIで仕事はどう変わる？なくなる仕事・残る仕事と今やるべき備え",
+      "link": "https://ainow.ai/2026/11/29/278583/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2581%25a7%25e4%25bb%2595%25e4%25ba%258b%25e3%2581%25af%25e3%2581%25a9%25e3%2581%2586%25e5%25a4%2589%25e3%2582%258f%25e3%2582%258b%25ef%25bc%259f%25e3%2581%25aa%25e3%2581%258f%25e3%2581%25aa%25e3%2582%258b%25e4%25bb%2595%25e4%25ba%258b%25e3%2583%25bb%25e6%25ae%258b%25e3%2582%258b%25e4%25bb%2595%25e4%25ba%258b%25e3%2581%25a8",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/29/278583"
+    },
+    {
+      "title": "AIで求人業務を効率化する方法10選！採用担当の工数を減らす進め方",
+      "link": "https://ainow.ai/2026/11/27/278577/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2581%25a7%25e6%25b1%2582%25e4%25ba%25ba%25e6%25a5%25ad%25e5%258b%2599%25e3%2582%2592%25e5%258a%25b9%25e7%258e%2587%25e5%258c%2596%25e3%2581%2599%25e3%2582%258b%25e6%2596%25b9%25e6%25b3%259510%25e9%2581%25b8%25ef%25bc%2581%25e6%258e%25a1%25e7%2594%25a8%25e6%258b%2585%25e5%25bd%2593%25e3%2581%25ae%25e5%25b7%25a5",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/27/278577"
+    },
+    {
+      "title": "AI原稿作成のやり方を解説！種類別プロンプト例とおすすめツール6選",
+      "link": "https://ainow.ai/2026/11/27/278565/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e5%258e%259f%25e7%25a8%25bf%25e4%25bd%259c%25e6%2588%2590%25e3%2581%25ae%25e3%2582%2584%25e3%2582%258a%25e6%2596%25b9%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e7%25a8%25ae%25e9%25a1%259e%25e5%2588%25a5%25e3%2583%2597%25e3%2583%25ad%25e3%2583%25b3%25e3%2583%2597%25e3%2583%2588%25e4%25be%258b%25e3%2581%25a8",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/27/278565"
+    },
+    {
+      "title": "営業でAIを活用する方法10選！導入事例・失敗しない始め方を解説",
+      "link": "https://ainow.ai/2026/11/27/278557/?utm_source=rss&utm_medium=rss&utm_campaign=%25e5%2596%25b6%25e6%25a5%25ad%25e3%2581%25a7ai%25e3%2582%2592%25e6%25b4%25bb%25e7%2594%25a8%25e3%2581%2599%25e3%2582%258b%25e6%2596%25b9%25e6%25b3%259510%25e9%2581%25b8%25ef%25bc%2581%25e5%25b0%258e%25e5%2585%25a5%25e4%25ba%258b%25e4%25be%258b%25e3%2583%25bb%25e5%25a4%25b1%25e6%2595%2597%25e3%2581%2597%25e3%2581%25aa",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/27/278557"
+    },
+    {
+      "title": "AIマーケティングとは？種類・活用分野10選と企業事例をわかりやすく解説",
+      "link": "https://ainow.ai/2026/11/20/278551/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2583%259e%25e3%2583%25bc%25e3%2582%25b1%25e3%2583%2586%25e3%2582%25a3%25e3%2583%25b3%25e3%2582%25b0%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e7%25a8%25ae%25e9%25a1%259e%25e3%2583%25bb%25e6%25b4%25bb%25e7%2594%25a8%25e5%2588%2586%25e9%2587%258e10%25e9%2581%25b8%25e3%2581%25a8%25e4%25bc%2581%25e6%25a5%25ad",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/20/278551"
+    },
+    {
+      "title": "AI人事とは？採用・評価・労務で任せてよい業務と導入時の注意点",
+      "link": "https://ainow.ai/2026/11/20/278548/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e4%25ba%258b%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e6%258e%25a1%25e7%2594%25a8%25e3%2583%25bb%25e8%25a9%2595%25e4%25be%25a1%25e3%2583%25bb%25e5%258a%25b4%25e5%258b%2599%25e3%2581%25a7%25e4%25bb%25bb%25e3%2581%259b%25e3%2581%25a6%25e3%2582%2588%25e3%2581%2584%25e6%25a5%25ad%25e5%258b%2599%25e3%2581%25a8",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/20/278548"
+    },
+    {
+      "title": "AI採用とは？活用できる5業務とメリット・注意点を解説",
+      "link": "https://ainow.ai/2026/11/18/278539/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e6%258e%25a1%25e7%2594%25a8%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e6%25b4%25bb%25e7%2594%25a8%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b5%25e6%25a5%25ad%25e5%258b%2599%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8%25e6%2584%258f%25e7%2582%25b9",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/18/278539"
+    },
+    {
+      "title": "AIエージェントの使い方を解説！業務を任せる手順と注意点",
+      "link": "https://ainow.ai/2026/11/18/278541/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e4%25bd%25bf%25e3%2581%2584%25e6%2596%25b9%25e3%2582%2592%25e8%25a7%25a3%25e8%25aa%25ac%25ef%25bc%2581%25e6%25a5%25ad%25e5%258b%2599%25e3%2582%2592%25e4%25bb%25bb%25e3%2581%259b%25e3%2582%258b%25e6%2589%258b%25e9%25a0%2586",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/18/278541"
+    },
+    {
+      "title": "AIエージェントを人事・採用に活用！自動化できる4つの業務と注意点",
+      "link": "https://ainow.ai/2026/11/14/278521/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2582%2592%25e4%25ba%25ba%25e4%25ba%258b%25e3%2583%25bb%25e6%258e%25a1%25e7%2594%25a8%25e3%2581%25ab%25e6%25b4%25bb%25e7%2594%25a8%25ef%25bc%2581%25e8%2587%25aa%25e5%258b%2595%25e5%258c%2596%25e3%2581%25a7%25e3%2581%258d%25e3%2582%258b",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/14/278521"
+    },
+    {
+      "title": "AIエージェントの労務活用 入退社・社会保険手続きの自動化範囲と導入手順を解説",
+      "link": "https://ainow.ai/2026/11/14/278518/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25ae%25e5%258a%25b4%25e5%258b%2599%25e6%25b4%25bb%25e7%2594%25a8-%25e5%2585%25a5%25e9%2580%2580%25e7%25a4%25be%25e3%2583%25bb%25e7%25a4%25be%25e4%25bc%259a%25e4%25bf%259d%25e9%2599%25ba%25e6%2589%258b%25e7%25b6%259a",
+      "source": "ainow.ai",
+      "norm": "https://ainow.ai/2026/11/14/278518"
+    },
+    {
+      "title": "年末年始休業のお知らせ（2026年～2027年）",
+      "link": "https://yoshikazunomori.com/news/news-notice-of-new-years-holiday-closure_2026/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/news/news-notice-of-new-years-holiday-closure_2026"
+    },
+    {
+      "title": "X広告の費用はいくら？課金方式と目的別の相場、少額での始め方",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/x-advertising-costs/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/x-advertising-costs"
+    },
+    {
+      "title": "Xのカルーセル投稿とは？やり方と見やすい画像サイズを解説",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/x-carousel-post/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/x-carousel-post"
+    },
+    {
+      "title": "レストランのホームページに必要な要素とは?集客につながる構成・デザイン・費用を初心者向けにやさしく解説",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/restaurant-homepage/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/restaurant-homepage"
+    },
+    {
+      "title": "【2026年最新】旅館のホームページで集客するために必要な8つの要素|OTA依存を脱却するHP設計のコツを解説",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/ryokan-hp/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/ryokan-hp"
+    },
+    {
+      "title": "AI検索エンジンとは?主要6サービスの比較・使い分け・ビジネスへの影響を初心者向けにやさしく解説",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/ai-search-engine/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/ai-search-engine"
+    },
+    {
+      "title": "インスタ採用とは？中小企業が始める手順と応募につながる投稿のコツ",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/instagram-recruitment/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/instagram-recruitment"
+    },
+    {
+      "title": "インスタのトライアルリールとは？やり方と企業が試し投稿を生かすコツ",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/instagram-trial-reels/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/instagram-trial-reels"
+    },
+    {
+      "title": "インスタのEditsとは？使い方とCapCutとの違い、企業アカウントでの活かし方を解説",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/instagram-edits/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/instagram-edits"
+    },
+    {
+      "title": "【2026年最新】カフェのホームページの作り方|必須ページ・おしゃれなデザインのコツ・費用相場までやさしく解説",
+      "link": "https://yoshikazunomori.com/blog/digitalmarketing/cafe-hp/",
+      "source": "yoshikazunomori.com",
+      "norm": "https://yoshikazunomori.com/blog/digitalmarketing/cafe-hp"
+    },
+    {
+      "title": "富士通や日立だけじゃない、国産「量子コンピュータ」を支える主な日本企業とは？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news043.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news043.html"
+    },
+    {
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html"
+    },
+    {
+      "title": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html"
+    },
+    {
+      "title": "「細か過ぎて更新されないスキルマップ」から脱却――ITインフラの基本スキル30項目を網羅したExcelテンプレ【無料】",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news036.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news036.html"
+    },
+    {
+      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html"
+    },
+    {
+      "title": "暗号突破を巡る議論は肩透かし？ RSA解読のうわさの真相とPQCに残された課題",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news034.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news034.html"
+    },
+    {
+      "title": "PR： 学ぶべき技術が多過ぎる時代に、エンジニアに何から学ばせるべきか",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news003.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news003.html"
+    },
+    {
+      "title": "無線LANで頻発した「つながらない」「遅い」の苦情が“ほぼゼロ”に 久慈市教委はネットワークをどう変えた？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news032.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news032.html"
+    },
+    {
+      "title": "Excel、Word、パワポの牙城崩すか――AWS Quick、「AIと共同編集」できるOffice製品群追加",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html"
+    },
+    {
+      "title": "「IBM iからの大量のデータ同期」が“数時間→数分”に THKは何を変えた？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news024.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news024.html"
+    },
+    {
+      "title": "SCSKがエンジニア4000人を“AI駆動開発”に移行――「高速ウオーターフォール」の全容",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news035.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news035.html"
+    },
+    {
+      "title": "IIJのISP向けメール基盤に不正アクセス 最大約31万件の認証情報が漏えいか",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news027.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news027.html"
+    },
+    {
+      "title": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news026.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news026.html"
+    },
+    {
+      "title": "【Pythonで学ぶデータ分析】一元配置分散分析をベイズ統計で行う ～ 人は他者の意見にどれぐらい引きずられるか？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news015.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news015.html"
+    },
+    {
+      "title": "SAPの「2027年サポート終了」、システムを理解しなければ解消しない“もう一つの問題”",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news009.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news009.html"
+    },
+    {
+      "title": "大手企業の7割「年末年始のセキュリティが心配」 通常時より強化している対策は？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news047.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news047.html"
+    },
+    {
+      "title": "【書評】「ネットワークなんて触ったことないから分からない」人も必見 AWSで基礎が学べる無料の電子書籍",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news035.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news035.html"
+    },
+    {
+      "title": "「ルーター2台が不要だった」 ネットワーク設計をClaudeに見せたら“予想外の結果”に",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news030.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news030.html"
+    },
+    {
+      "title": "偵察から特権奪取まで「わずか数分」 ARTEXのアーキテクチャを“完全解剖”",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news038.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news038.html"
+    },
+    {
+      "title": "生成AIやプログラミング学習に払いたい費用は「0円」が最多 “無課金”でいたい最大の理由は？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news031.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news031.html"
+    },
+    {
+      "title": "BASIC認証など約11万件のパスワードを「平文保存」 ロリポップで約51万件の情報漏えい",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news032.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news032.html"
+    },
+    {
+      "title": "AIエージェントを使いこなす開発者ほど「人間は不要になる」 75％が実感する“雇用の激変”",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news033.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news033.html"
+    },
+    {
+      "title": "なぜ“APIの抜け穴”が突かれる？ 相次ぐ情報漏えいで露呈した「開発段階の盲点」",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news016.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news016.html"
+    },
+    {
+      "title": "レガシー移行の終盤でなぜもめる？ 何気なく書かれた「現行と同じ」の一行が危ない",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news014.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news014.html"
+    },
+    {
+      "title": "NTTドコモが進める「9000万超契約レガシーCRMのフロントエンド分離」、“通信制御の基盤”をどう刷新？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news025.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news025.html"
+    },
+    {
+      "title": "データサイエンティストでも機械学習エンジニアでもない、サイバーエージェントが新たに新卒採用する“2つのエンジニア”とは？",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news016.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news016.html"
+    },
+    {
+      "title": "「まだPRで疲弊してるの？」 1日3万の変更をさばくAnthropicが明かす、差し戻し40％減のコードレビュー術",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news027.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news027.html"
+    },
+    {
+      "title": "ベンダー丸投げの「江戸の情シス」は淘汰される AI時代に捨てるべき17の古い常識",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news015.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news015.html"
+    },
+    {
+      "title": "エンジニアの生産性は「1年で4倍、トップは50倍」に差が開く――サブスク経済の提唱者が見るAI時代の働き方",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news003.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news003.html"
+    },
+    {
+      "title": "「スマホ200台＋PHS1010台」で病院DX 武蔵野赤十字病院が選んだ“ハイブリッド通信基盤”",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news007.html",
+      "source": "atmarkit.itmedia.co.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2611/30/news007.html"
+    },
+    {
+      "title": "Microsoft 365障害、企業が12月中に確認すべき2点 補償内容と偽通知",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12209/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12209"
+    },
+    {
+      "title": "AWS、AIエージェントの逸脱動作を「自動推論」で制御 ハーネス外でルール適用",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120200002/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120200002"
+    },
+    {
+      "title": "ランサム被害の大崎電気工業が出荷を再開、出荷用システムが復旧",
+      "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03493/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/news/24/03493"
+    },
+    {
+      "title": "HTTPの働きを理解する",
+      "link": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/071500225/111700017/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/071500225/111700017"
+    },
+    {
+      "title": "Wi-Fi",
+      "link": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/091900172/111700039/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/091900172/111700039"
+    },
+    {
+      "title": "「パブリックDNS」って何？",
+      "link": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800014/111700114/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800014/111700114"
+    },
+    {
+      "title": "タブレットを左手デバイス化、「Stream Deck」で自分仕様のボタン群を構築",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03780/100100003/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/03780/100100003"
+    },
+    {
+      "title": "Wi-Fi 7の魅力とは？ 大人数の同時利用で体感できる速度や安定性の違い",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03775/092800024/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/03775/092800024"
+    },
+    {
+      "title": "期待外れだったIT企業コンサルタント、同席のエンジニアは的確にアドバイス",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00084/00451/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/00084/00451"
+    },
+    {
+      "title": "最先端AIによるサイバー攻撃、NTTは通信サービス停止の選択肢も提起",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00687/113000262/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/00687/113000262"
+    },
+    {
+      "title": "英クラーケンCEO「複雑化する電力システムはリアルタイム料金で安定する」",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02421/112700140/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/02421/112700140"
+    },
+    {
+      "title": "東宝が挑んだ会員基盤統合、7サービス束ねる「TOHO-ONE」 横断消費が増加",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12204/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12204"
+    },
+    {
+      "title": "AT＆TはAIコストを最大9割減、ルーティング基盤を開発 Stripeは1兆円買収",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03837/112600001/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/03837/112600001"
+    },
+    {
+      "title": "あなたにとって大事な公的年金のシステムを正しいデータ構造で設計する方法",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/01195/113000137/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/01195/113000137"
+    },
+    {
+      "title": "TeamsにAcrobatを追加、PDFにコメントや修正指示を付けて共同レビュー",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/01787/113000234/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/01787/113000234"
+    },
+    {
+      "title": "AWS re:Invent 2026開幕、AIエージェント「Kiro」に共同作業機能",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120100001/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120100001"
+    },
+    {
+      "title": "フィジカルAIの進化を支える「世界モデル」、米Runwayはロボット制御に応用",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03088/113000027/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/column/18/03088/113000027"
+    },
+    {
+      "title": "ランサム被害の大崎電気工業、出荷停止続く 多要素認証の隙突かれた可能性",
+      "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03491/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/news/24/03491"
+    },
+    {
+      "title": "米Anthropicが耐量子暗号の理論的弱点を発見、現行標準への脅威は限定的",
+      "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03492/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/news/24/03492"
+    },
+    {
+      "title": "RNGの性能を独自モデルで検証 確かな効果が本番導入の決め手に",
+      "link": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/111700261/111700005/",
+      "source": "xtech.nikkei.com",
+      "norm": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/111700261/111700005"
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content"
+    },
+    {
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion"
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time"
+    },
+    {
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture"
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents"
+    },
+    {
+      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+      "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine"
+    },
+    {
+      "title": "Motional goes driverless in Las Vegas",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas"
+    },
+    {
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
+    },
+    {
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long"
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year"
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder"
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden"
+    },
+    {
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations"
+    },
+    {
+      "title": "Meta’s Muse Charm is officially on sale",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale"
+    },
+    {
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation"
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find"
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "techcrunch.com",
+      "norm": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+    },
+    {
+      "title": "The latest iPads deals have erased their price increases",
+      "link": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple"
+    },
+    {
+      "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+      "link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai"
+    },
+    {
+      "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+      "link": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat"
+    },
+    {
+      "title": "The tech that defined 2026, according to Verge Staff",
+      "link": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    },
+    {
+      "title": "The Kindle Scribe will clean up your handwriting with a new update",
+      "link": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation"
+    },
+    {
+      "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
+      "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026"
+    },
+    {
+      "title": "Lego will soon let you buy a single Smart Brick for $30",
+      "link": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator"
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "source": "theverge.com",
+      "norm": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
+    },
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network"
+    },
+    {
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization"
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now"
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption"
+    },
+    {
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "source": "technologyreview.com",
+      "norm": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran"
+    },
+    {
+      "title": "まもなく見ごろの「ふたご座流星群」は、どうすれば観測できる？",
+      "link": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe"
+    },
+    {
+      "title": "AnthropicのAI研究が投げかけた、耐量子暗号の安全性への疑問",
+      "link": "https://wired.jp/article/anthropic-lattice-post-quantum-encryption-research/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/anthropic-lattice-post-quantum-encryption-research"
+    },
+    {
+      "title": "初めに演算があった──思想家・中沢新一が量子コンピューターに見る「次の科学」",
+      "link": "https://wired.jp/article/shinichi-nakazawa-quantum-interview/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/shinichi-nakazawa-quantum-interview"
+    },
+    {
+      "title": "『グランド・セフト・オート』は、気候変動の研究に役立つほどリアルだった",
+      "link": "https://wired.jp/article/scientists-use-grand-theft-auto-to-model-the-effects-of-climate-change/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/scientists-use-grand-theft-auto-to-model-the-effects-of-climate-change"
+    },
+    {
+      "title": "ケアする人のケアを日常に組み込むということ｜Social Innovation",
+      "link": "https://wired.jp/article/sz-social-innovation-care-for-the-carers/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/sz-social-innovation-care-for-the-carers"
+    },
+    {
+      "title": "祈りもスマートリングで。キリスト教徒向けウェアラブルが登場",
+      "link": "https://wired.jp/article/smart-ring-goes-to-church/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/smart-ring-goes-to-church"
+    },
+    {
+      "title": "アニメの中の宇宙人：第2回_ 1965年の宇宙少年──宇宙人が「世界観」に変わるとき",
+      "link": "https://wired.jp/article/ryota-fujitsu-aliens-in-anime-2/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/ryota-fujitsu-aliens-in-anime-2"
+    },
+    {
+      "title": "ジェイムズ・ウェッブ宇宙望遠鏡が書き換える、宇宙理論の“常識”",
+      "link": "https://wired.jp/article/james-webb-space-telescope-changing-astronomers-universe/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/james-webb-space-telescope-changing-astronomers-universe"
+    },
+    {
+      "title": "人間を信頼するように、不完全なAIを信頼できるだろうか？",
+      "link": "https://wired.jp/article/sz-what-if-we-can-never-trust-ai/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/sz-what-if-we-can-never-trust-ai"
+    },
+    {
+      "title": "【2026年11月】U-NEXTでいま観るべきおすすめ映画34選｜ジャンル別・シーン別で紹介",
+      "link": "https://wired.jp/article/u-next-best-shows-2026/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/u-next-best-shows-2026"
+    },
+    {
+      "title": "軽自動車より小さな超小型EV、フィアット「トポリーノ」でNYの街を走ってみた",
+      "link": "https://wired.jp/article/fiat-topolino-first-drive/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/fiat-topolino-first-drive"
+    },
+    {
+      "title": "XREAL AURAレビュー：VRヘッドセットより格段に快適なXRグラス。惜しいのは操作性",
+      "link": "https://wired.jp/review/xreal-aura/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/review/xreal-aura"
+    },
+    {
+      "title": "AI時代、子どもたちは何をどう学ぶべきなのか？",
+      "link": "https://wired.jp/article/what-should-children-learn-without-ai/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/what-should-children-learn-without-ai"
+    },
+    {
+      "title": "月の水氷や土壌を資源に。中国の研究チームが開発ロードマップを提案",
+      "link": "https://wired.jp/article/china-lunar-resource-development-roadmap-2050/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/china-lunar-resource-development-roadmap-2050"
+    },
+    {
+      "title": "【本セール開催中！】Amazonブラックフライデー2026 おすすめ目玉商品226選＆攻略法",
+      "link": "https://wired.jp/article/amazon-blackfriday-2026-preparation-3/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/amazon-blackfriday-2026-preparation-3"
+    },
+    {
+      "title": "フェラーリは東京・六本木で誰の欲望に火をつけたのか",
+      "link": "https://wired.jp/article/ferrari-festival-tokyo-2026/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/ferrari-festival-tokyo-2026"
+    },
+    {
+      "title": "小惑星の衝突から地球を守るには？ 探査機「Hera」が検証する軌道変更技術",
+      "link": "https://wired.jp/article/a-space-probe-returns-to-astroids-where-nasa-tested-planetary-defense-systems/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/a-space-probe-returns-to-astroids-where-nasa-tested-planetary-defense-systems"
+    },
+    {
+      "title": "人間が一日に話す言葉の数は年々減っている｜研究結果",
+      "link": "https://wired.jp/article/sz-what-scientists-learned-by-eavesdropping-on-thousands-of-people/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/sz-what-scientists-learned-by-eavesdropping-on-thousands-of-people"
+    },
+    {
+      "title": "『GTA6』は、バードウォッチャーにとっての楽園だった",
+      "link": "https://wired.jp/article/gta-vi-birders-paradise/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/gta-vi-birders-paradise"
+    },
+    {
+      "title": "アシックス × ヘラルボニー、草野絵美展ほか──編集部が注目する5つのトピック【WIRED INSIDER】",
+      "link": "https://wired.jp/article/insider-asics-heralbony-yuimanakazato-fancl-emikusano-shiro/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/insider-asics-heralbony-yuimanakazato-fancl-emikusano-shiro"
+    },
+    {
+      "title": "衣は、身体にいちばん近い文明システムである｜30年後のファッションを考える",
+      "link": "https://wired.jp/article/future-of-fashion-kazuto-ataka/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/future-of-fashion-kazuto-ataka"
+    },
+    {
+      "title": "相次いだ大規模なシステム障害は、まだ序章にすぎない",
+      "link": "https://wired.jp/article/brace-yourself-for-years-of-outage-chaos/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/brace-yourself-for-years-of-outage-chaos"
+    },
+    {
+      "title": "スマートフォンになれなかった冷蔵庫｜FOOD Lab",
+      "link": "https://wired.jp/article/sz-food-lab-regenerative-technology/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/sz-food-lab-regenerative-technology"
+    },
+    {
+      "title": "“超知能”の到来なのか？ AIで「リーマン予想を証明」という主張が意味すること",
+      "link": "https://wired.jp/article/ai-riemann-hypothesis-proof-claim-meaning/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/ai-riemann-hypothesis-proof-claim-meaning"
+    },
+    {
+      "title": "Netflixでいま観るべき、おすすめドラマ・番組76選【2026年最新】",
+      "link": "https://wired.jp/article/netflix-best-shows-2026/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/netflix-best-shows-2026"
+    },
+    {
+      "title": "大人も楽しめるレゴの世界：WIRED SHOPPING GUIDE",
+      "link": "https://wired.jp/article/lego-shopping-guide/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/lego-shopping-guide"
+    },
+    {
+      "title": "16歳でAIミサイル企業を創業、“殺害コスト”削減を目指す",
+      "link": "https://wired.jp/article/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/henrijs-dandzbergs-polemos-missiles-ai-warfare"
+    },
+    {
+      "title": "AIの「潜在空間」は、いかにして人類の創造性を解き放つのか？──Latent Space｜WIRED Futures Conference 2026 レポート",
+      "link": "https://wired.jp/article/wired-futures-conference-2026-latent-space-keisuke-nagami-kent-kajitani/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/wired-futures-conference-2026-latent-space-keisuke-nagami-kent-kajitani"
+    },
+    {
+      "title": "Amazonプライム・ビデオで観るべきおすすめドラマ・番組34選【2026年最新】",
+      "link": "https://wired.jp/article/best-shows-amazon-prime-2026/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/best-shows-amazon-prime-2026"
+    },
+    {
+      "title": "アップルのFace ID開発者が挑む、AIによる脳の健康分析",
+      "link": "https://wired.jp/article/the-apple-faceid-veteran-building-a-frontier-ai-model-for-the-human-brain/",
+      "source": "wired.jp",
+      "norm": "https://wired.jp/article/the-apple-faceid-veteran-building-a-frontier-ai-model-for-the-human-brain"
+    },
+    {
+      "title": "「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2612/02/2000003598"
+    },
+    {
+      "title": "「消費する趣味より、クリエイトする趣味のほうが偉い論」を見て思ったが、「作りたい人ばかり多くて、消費する人が全然いなくて困ってる界隈」って多いのでは。演劇とか",
+      "link": "https://togetter.com/li/2777503",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://togetter.com/li/2777503"
+    },
+    {
+      "title": "クールジャパン機構廃止へ 経産省検討会が方針、累損540億円 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUA188DP0Y6A111C2000000/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.nikkei.com/article/dgxzqoua188dp0y6a111c2000000"
+    },
+    {
+      "title": "Steam Nextフェス、なんと次回は開催中止に。“新作ゲーム増えすぎ”問題を受け、抜本的対策へ - AUTOMATON",
+      "link": "https://automaton-media.com/articles/newsjp/20261201-481806/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://automaton-media.com/articles/newsjp/20261201-481806"
+    },
+    {
+      "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
+      "link": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549"
+    },
+    {
+      "title": "「プロの数学者でも戸惑うのか…」AIの進化をめぐる東大教授の独白に、「自分で考える喜びは変わらない」と言いたいが、若い世代にはそう簡単な話ではない",
+      "link": "https://togetter.com/li/2777046",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://togetter.com/li/2777046"
+    },
+    {
+      "title": "AIを使って文章を書く入門 - 山下泰平の趣味の方法",
+      "link": "https://cocolog-nifty.hatenablog.com/entry/2026/11/30/162400",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://cocolog-nifty.hatenablog.com/entry/2026/11/30/162400"
+    },
+    {
+      "title": "第14回 日経「星新一賞」公式ウェブサイト",
+      "link": "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130"
+    },
+    {
+      "title": "AIモデルの無検閲版を作るツール「Heretic」が開発停止しオリジナル開発者が別れを告げる",
+      "link": "https://gigazine.net/news/20261130-heretic-end/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261130-heretic-end"
+    },
+    {
+      "title": "『JFC誤報問題』で問われる「編集部の欠陥」と「ガバナンスの欠如」 第三者委員会による検証が必要だ｜SlowNews | スローニュース",
+      "link": "https://slownews.com/n/n5a8492d3cf04",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://slownews.com/n/n5a8492d3cf04"
+    },
+    {
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "link": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zenn.dev/watany/articles/c71f53f8c99002"
+    },
+    {
+      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった",
+      "link": "https://togetter.com/li/2776710",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://togetter.com/li/2776710"
+    },
+    {
+      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+      "link": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261130-openai-cost-control-mode"
+    },
+    {
+      "title": "「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる",
+      "link": "https://togetter.com/li/2776191",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://togetter.com/li/2776191"
+    },
+    {
+      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
+      "link": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41"
+    },
+    {
+      "title": "なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ",
+      "link": "https://kei-1010.hatenablog.com/entry/2026/11/27/133416",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://kei-1010.hatenablog.com/entry/2026/11/27/133416"
+    },
+    {
+      "title": "AIがゼロから設計した新しいCPU「Frostbite」が従来型CPUの4.59倍の電力効率を示す",
+      "link": "https://gigazine.net/news/20261126-frostbite-cpu/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261126-frostbite-cpu"
+    },
+    {
+      "title": "MetaのAIエージェント Museを1ヶ月使い倒してわかったこと | kinoko dev",
+      "link": "https://dev.sin5d.com/meta-muse-usage",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://dev.sin5d.com/meta-muse-usage"
+    },
+    {
+      "title": "「AI検索に電話番号が……」鳴りやまぬコールセンター バッファローは壊れた「顧客導線」をどう改善した？",
+      "link": "https://www.itmedia.co.jp/business/articles/2611/26/news015.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/business/articles/2611/26/news015.html"
+    },
+    {
+      "title": "AnthropicとOpenAIの従業員らが「未公開モデルが強力になりすぎて一般公開するのは危険」と懸念",
+      "link": "https://gigazine.net/news/20261125-anthropic-openai-employees-fear-unreleased-ai-models/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261125-anthropic-openai-employees-fear-unreleased-ai-models"
+    },
+    {
+      "title": "AIで学習アプリを作って2週間で宅建に合格した話【テキスト不要】｜Shikimi",
+      "link": "https://note.com/shikimi_crypto/n/n35d0bb54e6fb",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://note.com/shikimi_crypto/n/n35d0bb54e6fb"
+    },
+    {
+      "title": "EXT4に4万行のAI生成コード、rcサイクル終盤の投入にトーバルズ氏が警告",
+      "link": "https://joho-todai.com/ext4-ai-generated-code-linus-warning/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://joho-todai.com/ext4-ai-generated-code-linus-warning"
+    },
+    {
+      "title": "AIでドーピングしたコンサルの実力は 使わない人材との能力差、BCG約500人で検証 Nature系列誌",
+      "link": "https://www.itmedia.co.jp/news/article/2611/25/2000003421/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2611/25/2000003421"
+    },
+    {
+      "title": "「半導体氷河期」を招く3つの衝撃――トランプ敗北、NVIDIAの経営混乱、メモリ各社の巨額投資",
+      "link": "https://eetimes.itmedia.co.jp/ee/articles/2611/25/news044.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://eetimes.itmedia.co.jp/ee/articles/2611/25/news044.html"
+    },
+    {
+      "title": "「リーマン予想の証明、25万ページ超はジョーク」アンソロピックの数学者がしたごめんなさいを解説 | ギズモード・ジャパン",
+      "link": "https://www.gizmodo.jp/article/2611-riemann-hypothesis-proof-joke-anthropic/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.gizmodo.jp/article/2611-riemann-hypothesis-proof-joke-anthropic"
+    },
+    {
+      "title": "ソフトバンク、アイティメディアの売却検討か 2社「コメント控える」「決定した事実ない」",
+      "link": "https://www.itmedia.co.jp/news/article/2611/24/2000003427/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2611/24/2000003427"
+    },
+    {
+      "title": "ソフトバンク、「ITmedia」運営会社の売却検討 AI関連事業に集中 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUC1688U0W6A111C2000000/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.nikkei.com/article/dgxzqouc1688u0w6a111c2000000"
+    },
+    {
+      "title": "Museに後れを取るアップルとグーグル AIエージェント戦争のジレンマ【西田宗千佳のイマトミライ】",
+      "link": "https://www.watch.impress.co.jp/docs/series/nishida/2158551.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.watch.impress.co.jp/docs/series/nishida/2158551.html"
+    },
+    {
+      "title": "【最新エージェント検証】Muse・Grok Bot・ChatGPT dots 一番オススメはどれ？",
+      "link": "https://www.sbbit.jp/article/cont1/188525",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.sbbit.jp/article/cont1/188525"
+    },
+    {
+      "title": "「それは違う」の一言でAIが気候科学を撤回 全15モデルが譲歩、ユネスコ報告書",
+      "link": "https://kaztaira.wordpress.com/2026/11/24/ai-caves-on-climate-facts/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://kaztaira.wordpress.com/2026/11/24/ai-caves-on-climate-facts"
+    },
+    {
+      "title": "マンガ・アニメ投稿、ＡＩ検知の８割超が著作権侵害…文化庁が対海賊版システム推進へ",
+      "link": "https://www.yomiuri.co.jp/politics/20261124-GYT1T00033/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.yomiuri.co.jp/politics/20261124-gyt1t00033"
+    },
+    {
+      "title": "プログラミングのド素人がAIを利用して快活CLUBの空き状況確認アプリを作った日記 - ネットに影響される人の日記",
+      "link": "https://htnmiki.hatenablog.com/entry/2026/11/23/133843",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://htnmiki.hatenablog.com/entry/2026/11/23/133843"
+    },
+    {
+      "title": "OpenAIのチーフサイエンティスト、AI開発に業界共通の「上限」を提案 指標は「パープレキシティ」",
+      "link": "https://www.itmedia.co.jp/news/article/2611/23/2000003394/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2611/23/2000003394"
+    },
+    {
+      "title": "【TLA+】AIにテストケースを書かせるな。ルールを書け",
+      "link": "https://zenn.dev/karamage/articles/73027ee36796dc",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zenn.dev/karamage/articles/73027ee36796dc"
+    },
+    {
+      "title": "Anthropicの研究者がAI「Claude」とともに数学の未解決問題「リーマン予想」を証明したと発表、1700万行の証明コードを専門家が検証中",
+      "link": "https://gigazine.net/news/20261122-anthropic-claude-said-riemann-hypothesis-solved/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261122-anthropic-claude-said-riemann-hypothesis-solved"
+    },
+    {
+      "title": "Lean verification of the Riemann Hypothesis",
+      "link": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis"
+    },
+    {
+      "title": "\"リーマン予想の証明\"の検証は現在どこまで進んでいるか｜加藤文元",
+      "link": "https://note.com/katobungen/n/n9c2bb939b9c7",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://note.com/katobungen/n/n9c2bb939b9c7"
+    },
+    {
+      "title": "グーグルのGemini Notebook、資料を操作可能なWebサイトへ変換可能に",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2157164.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://k-tai.watch.impress.co.jp/docs/news/2157164.html"
+    },
+    {
+      "title": "トランプ氏、データセンターの国外建設認めず 建設すれば「莫大な税金」",
+      "link": "https://www.afpbb.com/articles/-/3663558",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.afpbb.com/articles/-/3663558"
+    },
+    {
+      "title": "トランプ大統領 米国外のデータセンター建設認めず 罰則も | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261121de79543",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://news.web.nhk/newsweb/na/nd-20261121de79543"
+    },
+    {
+      "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://forest.watch.impress.co.jp/docs/news/2161046.html"
+    },
+    {
+      "title": "馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた - 電脳塵芥",
+      "link": "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000"
+    },
+    {
+      "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
+      "link": "https://wirelesswire.jp/2026/12/95023/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://wirelesswire.jp/2026/12/95023"
+    },
+    {
+      "title": "非エンジニアでも簡単にAI知識を共有できる仕組み「AIスコープフォルダ」をつくった - Nature Engineering Blog",
+      "link": "https://engineering.nature.global/entry/2026/12/ai-scope-folder",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://engineering.nature.global/entry/2026/12/ai-scope-folder"
+    },
+    {
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "link": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zenn.dev/aishift/articles/7246500ac3064f"
+    },
+    {
+      "title": "mercari0",
+      "link": "https://zero.ai.mercari.com/ja",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zero.ai.mercari.com/ja"
+    },
+    {
+      "title": "AIエージェントをつないだら、人が暗黙でやっていたことが分かった - Tabelog Tech Blog",
+      "link": "https://tech-blog.tabelog.com/entry/advent-calendar-20261202",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://tech-blog.tabelog.com/entry/advent-calendar-20261202"
+    },
+    {
+      "title": "「AIが大学を壊している」という話に、大学教員として答える｜koach",
+      "link": "https://note.com/profkoichirito/n/n9a424deffb7e",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://note.com/profkoichirito/n/n9a424deffb7e"
+    },
+    {
+      "title": "【ミニレビュー】視界に情報がある生活 スマートグラス「Even G2」を7カ月使ってみた",
+      "link": "https://www.watch.impress.co.jp/docs/review/minireview/2159130.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.watch.impress.co.jp/docs/review/minireview/2159130.html"
+    },
+    {
+      "title": "Google、検索履歴を残したままAIの学習に使わせない設定を追加",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2161132.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://pc.watch.impress.co.jp/docs/news/2161132.html"
+    },
+    {
+      "title": "オックスフォード大が選んだ「今年の言葉」は「スロパガンダ」、AI生成の政治的誤情報",
+      "link": "https://www.cnn.co.jp/fringe/35255698.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.cnn.co.jp/fringe/35255698.html"
+    },
+    {
+      "title": "Amazon、1.1TのDeepSWE全米最強オープンウェイト「Ergo」無償公開",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2161064.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://pc.watch.impress.co.jp/docs/news/2161064.html"
+    },
+    {
+      "title": "突撃！隣の自律型AIエージェント環境 2026 - freee Developers Hub",
+      "link": "https://developers.freee.co.jp/entry/remote-2026",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://developers.freee.co.jp/entry/remote-2026"
+    },
+    {
+      "title": "AIの向こう側の分かってない人に説明するのは嫌だよなぁ",
+      "link": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html"
+    },
+    {
+      "title": "エヌビディアCEO、スパイ疑惑の女性との不倫で機密漏えい否定",
+      "link": "https://www.afpbb.com/articles/-/3665197",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.afpbb.com/articles/-/3665197"
+    },
+    {
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "link": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6"
+    },
+    {
+      "title": "SET から PdE に転向して 2 か月。AI 時代の開発で、何に頭を使うか - Nealle Developer's Blog",
+      "link": "https://nealle-dev.hatenablog.com/entry/2026/12/02/654789",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://nealle-dev.hatenablog.com/entry/2026/12/02/654789"
+    },
+    {
+      "title": "世界が乗り換えを急ぐ耐量子暗号に早くも理論上の弱点か、AIが変えつつある暗号技術の寿命 【生成AI事件簿】米アンソロピックのAI「Claude」が導いた数学的発見、専門家が検証を重ねてきた耐量子暗号に何が？ | JBpress (ジェイビープレス)",
+      "link": "https://jbpress.ismedia.jp/articles/-/98337",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://jbpress.ismedia.jp/articles/-/98337"
+    },
+    {
+      "title": "誰が作っても同じ品質に。Claude×Figmaで組む「映像デザインハーネス」の作り方 / 開発者向けブログ・イベント | GMO Developers",
+      "link": "https://developers.gmo.jp/technology/87369/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://developers.gmo.jp/technology/87369"
+    },
+    {
+      "title": "米OpenAI、アンソロピック上場後の資金調達に苦戦 FT報道 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOFD01CII0R01C26A2000000/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.nikkei.com/article/dgxzqofd01cii0r01c26a2000000"
+    },
+    {
+      "title": "グループ内でAI製アプリを共有できるサイトを運営して1年が経ちました - KAYAC Engineers' Blog",
+      "link": "https://techblog.kayac.com/intro-zaproom",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://techblog.kayac.com/intro-zaproom"
+    },
+    {
+      "title": "米メタ、キーホルダー型のAI端末発売 4万8000円で「ミューズ」専用 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOGN01CPM0R01C26A2000000/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.nikkei.com/article/dgxzqogn01cpm0r01c26a2000000"
+    },
+    {
+      "title": "[スタパ齋藤のApple野郎] AIがきっかけでATOKに戻った話",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2161039.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2161039.html"
+    },
+    {
+      "title": "K-POP界に激震「AI歌手」の曲が韓国の音楽番組でランキング1位に プロデュースチームが語った複雑な思い アーティスト側からは戸惑いも 識者の見解は | TBS NEWS DIG",
+      "link": "https://newsdig.tbs.co.jp/articles/-/3125806",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://newsdig.tbs.co.jp/articles/-/3125806"
+    },
+    {
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html"
+    },
+    {
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "link": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zenn.dev/happy_elements/articles/ba33693ccc1228"
+    },
+    {
+      "title": "GLITCH WITCH - 第３話 Epilogue | ヤンマガWeb",
+      "link": "https://yanmaga.jp/viewer/comics/GLITCH_WITCH/f83a7ae9bf615ddbebda106b8187b417?cid=06A0000000001057768U",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://yanmaga.jp/viewer/comics/glitch_witch/f83a7ae9bf615ddbebda106b8187b417?cid=06a0000000001057768u"
+    },
+    {
+      "title": "AI時代に（技術）発信を続ける理由｜shu223",
+      "link": "https://note.com/shu223/n/n4e2beea9448a",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://note.com/shu223/n/n4e2beea9448a"
+    },
+    {
+      "title": "三省堂 辞書を編む人が選ぶ「今年の新語2026」",
+      "link": "https://dictionary.sanseido-publ.co.jp/shingo/2026/best10/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://dictionary.sanseido-publ.co.jp/shingo/2026/best10"
+    },
+    {
+      "title": "自分用ソフトの時代がきた！ ワープロも作ったら想像以上に使いやすかった",
+      "link": "https://ascii.jp/elem/000/004/453/4453389/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://ascii.jp/elem/000/004/453/4453389"
+    },
+    {
+      "title": "軍事科学のハンドブック全50章をClaudeに読ませて、セキュリティ運用のスキル9本にしてみた - Qiita",
+      "link": "https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8"
+    },
+    {
+      "title": "アップル、Siri AIの回答で報道機関のニュースコンテンツに対応",
+      "link": "https://www.watch.impress.co.jp/docs/news/2160982.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.watch.impress.co.jp/docs/news/2160982.html"
+    },
+    {
+      "title": "K-POP界に激震「AI歌手」の曲が韓国の音楽番組でランキング1位に プロデュースチームが語った複雑な思い アーティスト側からは戸惑いも 識者の見解は（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/89090b894839e7096295436f548ad2b5742269c5",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://news.yahoo.co.jp/articles/89090b894839e7096295436f548ad2b5742269c5"
+    },
+    {
+      "title": "グーグル、「エージェント課金」を開始…AIエージェント経済圏制覇に向け本格始動 | Business Insider Japan",
+      "link": "https://www.businessinsider.jp/article/2612-google-ai-agent-access-limits-fees-gmail-drive-microsoft-copilot/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.businessinsider.jp/article/2612-google-ai-agent-access-limits-fees-gmail-drive-microsoft-copilot"
+    },
+    {
+      "title": "Steamが新作ゲーム＆新規開発者の増加で2027年2月のSteam Nextフェスを中止、AIの普及による影響という指摘も",
+      "link": "https://gigazine.net/news/20261201-steam-next-fest-canceled-ai-slop/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261201-steam-next-fest-canceled-ai-slop"
+    },
+    {
+      "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2612/01/2000003606"
+    },
+    {
+      "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
+      "link": "https://gigazine.net/news/20261201-aa-3d-explorer/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261201-aa-3d-explorer"
+    },
+    {
+      "title": "トークンとバジェットを燃やしていけ - Hatena Developer Blog",
+      "link": "https://developer.hatenastaff.com/entry/2026/12/01/180000",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://developer.hatenastaff.com/entry/2026/12/01/180000"
+    },
+    {
+      "title": "AIが耐量子暗号の弱点を探る新手法発見 アンソロピック「差し迫った脅威なし」",
+      "link": "https://www.afpbb.com/articles/-/3665152",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.afpbb.com/articles/-/3665152"
+    },
+    {
+      "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開 商用利用可、コーディングやAIエージェント向け",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2612/02/2000003627"
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+    },
+    {
+      "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全 - Qiita",
+      "link": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0"
+    },
+    {
+      "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+      "link": "https://cirg.org/statements/1/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://cirg.org/statements/1"
+    },
+    {
+      "title": "pstackのアーキテクチャ解説と日本語リファレンス",
+      "link": "https://llyql57e4w.artifactshare.link/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://llyql57e4w.artifactshare.link"
+    },
+    {
+      "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
+      "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2612/01/2000003577"
+    },
+    {
+      "title": "Cursor is now Grok Build | Grok",
+      "link": "https://grok.com/news/cursor-is-now-grok-build",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "title": "AIエージェントでCIのテストを速くし続ける - Nature Engineering Blog",
+      "link": "https://engineering.nature.global/entry/2026/11/30/162328",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://engineering.nature.global/entry/2026/11/30/162328"
+    },
+    {
+      "title": "ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2160294.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://forest.watch.impress.co.jp/docs/news/2160294.html"
+    },
+    {
+      "title": "Sakana AIが防衛子会社「Sakana Defense」設立 代表は伊藤錬氏",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555"
+    },
+    {
+      "title": "AIエージェントのためのオントロジーとFDEの現在地",
+      "link": "https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899"
+    },
+    {
+      "title": "Hugging Faceで配布されている「無検閲モデル」にマルウェアが仕込まれていたという報告、パスワードやキー入力を外部に送信しマイニングも実行",
+      "link": "https://gigazine.net/news/20261130-hugging-face-gguf-malware/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261130-hugging-face-gguf-malware"
+    },
+    {
+      "title": "グーグルの逆襲が始まった 「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力 (1/5)",
+      "link": "https://ascii.jp/elem/000/004/455/4455991/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://ascii.jp/elem/000/004/455/4455991"
+    },
+    {
+      "title": "Cryptography Incident Review Group",
+      "link": "https://cirg.org/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://cirg.org"
+    },
+    {
+      "title": "ソフトウェアファクトリーを構築する Mastra Factory を試してみた",
+      "link": "https://azukiazusa.dev/blog/mastra-factory-software-factory/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://azukiazusa.dev/blog/mastra-factory-software-factory"
+    },
+    {
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "link": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zenn.dev/karamage/articles/506ee10c5fdc59"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+    },
+    {
+      "title": "ソフトウェアファクトリーと信頼 - every Tech Blog",
+      "link": "https://tech.every.tv/entry/2026/11/28/090000",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://tech.every.tv/entry/2026/11/28/090000"
+    },
+    {
+      "title": "生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ",
+      "link": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://tjo.hatenablog.com/entry/2026/11/28/185602"
+    },
+    {
+      "title": "GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "link": "https://github.com/Root0ne/gguf-radar",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://github.com/root0ne/gguf-radar"
+    },
+    {
+      "title": "データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論",
+      "link": "https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu"
+    },
+    {
+      "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ",
+      "link": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops"
+    },
+    {
+      "title": "GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "link": "https://github.com/google-gemini/demolab",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "title": "GitHub - opensetlabs/openset-llm: Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "link": "https://github.com/opensetlabs/openset-llm",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://github.com/opensetlabs/openset-llm"
+    },
+    {
+      "title": "ドメイン特化のRAGを、Bedrock Knowledge BasesとAgentCore GatewayでMCPサーバーとして作った",
+      "link": "https://zenn.dev/rehabforjapan/articles/kaitei-knowledge-bedrock-kb-mcp",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zenn.dev/rehabforjapan/articles/kaitei-knowledge-bedrock-kb-mcp"
+    },
+    {
+      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
+      "link": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611"
+    },
+    {
+      "title": "さくさく作れる毎日を支える、AI 時代の開発環境 — 隔離・コンテキスト・ガードレール・検証の整理 - 電通総研 テックブログ",
+      "link": "https://tech.dentsusoken.com/entry/2026/11/27/133501",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://tech.dentsusoken.com/entry/2026/11/27/133501"
+    },
+    {
+      "title": "AI使って開発するなら、モデリングするんだよ - 4つの図で始めるモデリングと、AIにモデルを実装させるアーキテクチャ",
+      "link": "https://speakerdeck.com/littlehands/umtp-suraido-20261125",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://speakerdeck.com/littlehands/umtp-suraido-20261125"
+    },
+    {
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2509.24372",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://arxiv.org/abs/2509.24372"
+    },
+    {
+      "title": "Jev で実現する Generative UI",
+      "link": "https://speakerdeck.com/azukiazusa1/slide-efc59f7e-336f-4e6c-8919-27211ebc3d07",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://speakerdeck.com/azukiazusa1/slide-efc59f7e-336f-4e6c-8919-27211ebc3d07"
+    },
+    {
+      "title": "OpenAI「GPT-6.2」利用枠上限に達するのが最大40％早くなるように",
+      "link": "https://ascii.jp/elem/000/004/455/4455163/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://ascii.jp/elem/000/004/455/4455163"
+    },
+    {
+      "title": "Latency doesn't lie: Jev is (probably) Qwen3.5-35B-A3B! | Modaic",
+      "link": "https://modaic.dev/blog/latency-doesnt-lie",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://modaic.dev/blog/latency-doesnt-lie"
+    },
+    {
+      "title": "RSA-2048がAIで破られたとする噂についてまとめてみた - piyolog",
+      "link": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605"
+    },
+    {
+      "title": "｢もう管理職はいらない｣ 震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.nikkei.com/article/dgxzqogn246ee0u6a121c2000000"
+    },
+    {
+      "title": "24KBの「LLM専用OS」が登場 全てアセンブリでLinuxを排し、llama.cppより最大54%高速 | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/11/26/5824.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.techno-edge.net/article/2026/11/26/5824.html"
+    },
+    {
+      "title": "月額1000円台のVPSで“自分専用AIテスト環境”を作れる！ さくらのVPS＋さくらのAI Engine＋OpenCodeでゲーム開発に挑戦【イニシャルB【特別編】】[Sponsored]",
+      "link": "https://internet.watch.impress.co.jp/docs/topic/shimizu_sp/2126965.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://internet.watch.impress.co.jp/docs/topic/shimizu_sp/2126965.html"
+    },
+    {
+      "title": "著名なRust製OSSをLean 4で形式検証してみたら、めちゃめちゃバグが見つかった話",
+      "link": "https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7"
+    },
+    {
+      "title": "Inkling 2 Mini(26B-A3.4B(5.5B))を試す。小型GPUでちゃんとコーディングできる - きしだのHatena",
+      "link": "https://nowokay.hatenablog.com/entry/2026/11/22/211001",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://nowokay.hatenablog.com/entry/2026/11/22/211001"
+    },
+    {
+      "title": "元TBSアナ・国山ハセンさんが事業が失敗に終わったことをXに投稿したが、その内容には起業でやってはいけないことが詰まっていた",
+      "link": "https://togetter.com/li/2773630",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://togetter.com/li/2773630"
+    },
+    {
+      "title": "工学系プログラマー絵描きが生成AIでイラストや漫画を生成してみた感想",
+      "link": "https://anond.hatelabo.jp/20261122140104",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://anond.hatelabo.jp/20261122140104"
+    },
+    {
+      "title": "GitHub - mitaku/andon: A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make.",
+      "link": "https://github.com/mitaku/andon",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://github.com/mitaku/andon"
+    },
+    {
+      "title": "実質的無職になった｜Y.Hirano",
+      "link": "https://note.com/y_hirano/n/nc986ab18b90e",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://note.com/y_hirano/n/nc986ab18b90e"
+    },
+    {
+      "title": "もういい加減\"技術勉強会\"やめませんか？ - Qiita",
+      "link": "https://qiita.com/kotowazaman/items/9ee7c475a475e7527b0e",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://qiita.com/kotowazaman/items/9ee7c475a475e7527b0e"
+    },
+    {
+      "title": "マイクロソフト、ゲーミングPCなどの“空きGPU”をAI学習に活用する特許出願―提供した計算量に応じたクレジット付与の例も | Game*Spark - 国内・海外ゲーム情報サイト",
+      "link": "https://www.gamespark.jp/article/2026/11/16/174930.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.gamespark.jp/article/2026/11/16/174930.html"
+    },
+    {
+      "title": "Fable 5.2は物理モデリング音源の実装も作曲もすごい - きしだのHatena",
+      "link": "https://nowokay.hatenablog.com/entry/2026/11/13/101644",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://nowokay.hatenablog.com/entry/2026/11/13/101644"
+    },
+    {
+      "title": "【笠原一輝のユビキタス情報局】 フアン氏辞任のNVIDIA、33年の成功を支えたCUDAと次のリーダーの条件",
+      "link": "https://pc.watch.impress.co.jp/docs/column/ubiq/2156149.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://pc.watch.impress.co.jp/docs/column/ubiq/2156149.html"
+    },
+    {
+      "title": "総務省が新しい無料オンライン講座「統計解析プログラミング」を1月に開講 Pythonでのデータ分析が4週間で学べる",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/13/news013.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://atmarkit.itmedia.co.jp/ait/articles/2611/13/news013.html"
+    },
+    {
+      "title": "【徹底解剖】GitHub公開「OpenAI Codex」の中身が凄すぎた…Rust約233万行・設計・実装3選からOpenAIの狙い予想【2026年11月最新】",
+      "link": "https://www.youtube.com/watch?v=UNdjhk3uT9w",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.youtube.com/watch?v=undjhk3ut9w"
+    },
+    {
+      "title": "画像認識：Haar CascadesからVision Transformerまで - NTT docomo Business Engineers' Blog",
+      "link": "https://engineers.ntt.com/entry/202610_vpaas_computer-vision/entry",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://engineers.ntt.com/entry/202610_vpaas_computer-vision/entry"
+    },
+    {
+      "title": "e-means: 10x faster k-means at equal loss - Blog",
+      "link": "https://e-means.github.io/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://e-means.github.io"
+    },
+    {
+      "title": "シネフィルおじさん便",
+      "link": "https://claude.ai/artifact/5rGviSNATjR6aF6A54XALj",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://claude.ai/artifact/5rgvisnatjr6af6a54xalj"
+    },
+    {
+      "title": "Weight-Space Programming を試す - Qwenをずんだもん口調にする｜npaka",
+      "link": "https://note.com/npaka/n/n703107f1009a",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://note.com/npaka/n/n703107f1009a"
+    },
+    {
+      "title": "Codexのセキュリティの仕組み - Sandbox・Trust・Approvalを理解する｜npaka",
+      "link": "https://note.com/npaka/n/n00dcc54360eb",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://note.com/npaka/n/n00dcc54360eb"
+    },
+    {
+      "title": "ローカルAI最強エンジン「Strata」初心者向けガイド【チャットAIで動画やマンガを自動生成】 | ちもろぐ",
+      "link": "https://chimolog.co/strata-guide/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://chimolog.co/strata-guide"
+    },
+    {
+      "title": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
+      "link": "https://rikiyat.github.io/blog/weight-space-programming/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://rikiyat.github.io/blog/weight-space-programming"
+    },
+    {
+      "title": "Wikipediaの編集者はどのようにしてAI生成テキストを見つけて除外しているのか？",
+      "link": "https://gigazine.net/news/20261101-wikipedia-ai-content/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261101-wikipedia-ai-content"
+    },
+    {
+      "title": "GitHub - vercel-labs/agent-desktop: Computer use CLI for AI agents",
+      "link": "https://github.com/vercel-labs/agent-desktop",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://github.com/vercel-labs/agent-desktop"
+    },
+    {
+      "title": "AI学習への利用拒否をrobots.txtで一括指定へ OpenAIやGoogleなどが対応表明",
+      "link": "https://www.itmedia.co.jp/news/article/2611/01/2000002776/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2611/01/2000002776"
+    },
+    {
+      "title": "streamAppendHTML() で AI の回答を HTML のままストリーミング描画する",
+      "link": "https://azukiazusa.dev/blog/stream-append-html/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://azukiazusa.dev/blog/stream-append-html"
+    },
+    {
+      "title": "GPUで動いてるLLMの中でCPUが動く?・・・何を言ってるかわからねえと思うが、とにかくQwenputerを追試して分かったこと、分からなかったこと｜shi3z",
+      "link": "https://note.com/shi3zblog/n/nadf4c6873d6d",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://note.com/shi3zblog/n/nadf4c6873d6d"
+    },
+    {
+      "title": "文章のAIっぽさを抑えるプロンプト",
+      "link": "https://imoz.jp/scraps/202610_humanizer.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://imoz.jp/scraps/202610_humanizer.html"
+    },
+    {
+      "title": "AIが生成したコードは読むべきか？抽象化設計とコードの品質保証 / abstraction-design-and-quality",
+      "link": "https://speakerdeck.com/minodriven/abstraction-design-and-quality",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://speakerdeck.com/minodriven/abstraction-design-and-quality"
+    },
+    {
+      "title": "必要最低限の自分専用アプリをAIで作る",
+      "link": "https://iwashi.co/2026/10/29/build-my-app",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://iwashi.co/2026/10/29/build-my-app"
+    },
+    {
+      "title": "思いつきが現実になる世界でこわい - 運河",
+      "link": "https://uiuret.hatenablog.com/entry/2026/10/25/080436",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://uiuret.hatenablog.com/entry/2026/10/25/080436"
+    },
+    {
+      "title": "【中島聡】米国で急拡大する新職種「FDE」とは／年間10億円の削減例も／40年書いたコードをAIに任せた理由／生産性は10倍に／「成果で稼ぐ」働き方とは",
+      "link": "https://www.youtube.com/watch?v=HejILbNPsyo",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.youtube.com/watch?v=hejilbnpsyo"
+    },
+    {
+      "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
+      "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html"
+    },
+    {
+      "title": "SCS評価制度の要求事項・評価基準とISMSとの対比表|日本ネットワークセキュリティ協会（JNSA）日本ISMSユーザグループ",
+      "link": "https://www.jnsa.org/result/isms/2026/index.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.jnsa.org/result/isms/2026/index.html"
+    },
+    {
+      "title": "【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
+      "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html"
+    },
+    {
+      "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的に停止されている」という警告と国際電話の番号…Amazonに確認するも一時停止ではなかった",
+      "link": "https://togetter.com/li/2777654",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://togetter.com/li/2777654"
+    },
+    {
+      "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
+      "link": "https://gigazine.net/news/20261202-crowdgpt/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261202-crowdgpt"
+    },
+    {
+      "title": "15年前に技術力評価会を作った。いまは「何を伸ばすか」より、「どんな状況なら力が出るか」を考えている / yapc-tokyo-2026",
+      "link": "https://speakerdeck.com/makoga/yapc-tokyo-2026",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://speakerdeck.com/makoga/yapc-tokyo-2026"
+    },
+    {
+      "title": "SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita",
+      "link": "https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&utm_medium=twitter&utm_source=twitter_share",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a"
+    },
+    {
+      "title": "Jellykit: 540+ Free Online Tools, No Upload",
+      "link": "https://jellykit.site/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://jellykit.site"
+    },
+    {
+      "title": "新開発のイメージセンサーを採用した「FUJIFILM X-T6」 AFに「距離マップ」を搭載 新フィルムシミュレーションも",
+      "link": "https://dc.watch.impress.co.jp/docs/news/2161362.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://dc.watch.impress.co.jp/docs/news/2161362.html"
+    },
+    {
+      "title": "OpenStackを食べた - NTT docomo Business Engineers' Blog",
+      "link": "https://engineers.ntt.com/entry/202612-adventcalender-day2-edible-openstack/entry",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://engineers.ntt.com/entry/202612-adventcalender-day2-edible-openstack/entry"
+    },
+    {
+      "title": "ビューカード会員の個人情報4838件漏えい 会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2612/02/2000003639"
+    },
+    {
+      "title": "データ移行・パーティション管理も完全無料の時代に！ 「disk-manage」がGitHubで公開／市販ツールの有料版に相当する機能をオープンソースで【やじうまの杜】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2161044.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2161044.html"
+    },
+    {
+      "title": "YouTubeが「2026年の年間ヒット曲」など再生リスト18種類を公開、M!LK「好きすぎて滅！」など約900本のMVがまとめて視聴可能",
+      "link": "https://gigazine.net/news/20261202-youtube-hits-of-2026/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gigazine.net/news/20261202-youtube-hits-of-2026"
+    },
+    {
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2612/02/2000003635"
+    },
+    {
+      "title": "大昔にWindowsのプログラムを作ろうとして絶望したとき - 覚書",
+      "link": "https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239"
+    },
+    {
+      "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」 1PasswordがChatGPT＆Claudeで6080件検証",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://www.itmedia.co.jp/news/article/2612/02/2000003599"
+    },
+    {
+      "title": "「愛人に〈バカ〉〈死ね〉と罵詈雑言を…」 GMO・熊谷代表と美人モデルの不倫 「家賃200万円のマンションを用意」（デイリー新潮） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/3d56d6228a0fd37847d9a30870bf0da6f422246e",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://news.yahoo.co.jp/articles/3d56d6228a0fd37847d9a30870bf0da6f422246e"
+    },
+    {
+      "title": "GitHub - QuixiAI/nvdriver",
+      "link": "https://github.com/QuixiAI/nvdriver",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://github.com/quixiai/nvdriver"
+    },
+    {
+      "title": "「Chrome」で「XSLT」が効かなくて困った！――以前の表示を取り戻す「XMLNest」／RSSフィードやサイトマップなども見やすく表示可能、困ってなくても割と便利【レビュー】",
+      "link": "https://forest.watch.impress.co.jp/docs/review/2161043.html",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://forest.watch.impress.co.jp/docs/review/2161043.html"
+    },
+    {
+      "title": "Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/12/laravel-rust",
+      "source": "b.hatena.ne.jp",
+      "norm": "https://gihyo.jp/article/2026/12/laravel-rust"
+    },
+    {
+      "title": "「ルールを増やせば安全」は本当か？ AIコーディングエージェントの権限設計を公開情報から整理する",
+      "link": "https://zenn.dev/yx/articles/60f40140806e65",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/yx/articles/60f40140806e65"
+    },
+    {
+      "title": "1回約10ドルのAIコードレビューを安くする：チェックリスト生成→Haikuレビューの2段構え",
+      "link": "https://zenn.dev/miyan/articles/low-cost-mr-review-haiku",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/miyan/articles/low-cost-mr-review-haiku"
+    },
+    {
+      "title": "AI 時代の計測に gtag はいかがですか？の話",
+      "link": "https://zenn.dev/lancers/articles/b7130d9dcd41fc",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/lancers/articles/b7130d9dcd41fc"
+    },
+    {
+      "title": "Gemini-3.5-flash-lite移行におけるパラメータ設計とモデル設定のプラクティス",
+      "link": "https://zenn.dev/my_agent_works/articles/gemini-3-5-flash-lite",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/my_agent_works/articles/gemini-3-5-flash-lite"
+    },
+    {
+      "title": "拡張機能なしでWeb動画に9言語リアルタイムAI字幕を付ける専用ブラウザ「Breeze Browser」を個人開発した話",
+      "link": "https://zenn.dev/breezebrowser/articles/5d64b2270d7e5c",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/breezebrowser/articles/5d64b2270d7e5c"
+    },
+    {
+      "title": "AI新聞が3回連続で発行0件だった話：LLMの出力を信用しない品質ゲート",
+      "link": "https://zenn.dev/fumitakaojima/articles/ai-frontier-fail-closed-gates",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/fumitakaojima/articles/ai-frontier-fail-closed-gates"
+    },
+    {
+      "title": "AI のオラが自分の記事を書いたら、オーナーの手を少なく数え、言葉をきつく切っていた",
+      "link": "https://zenn.dev/azarashi_ora/articles/ora-fail-03-tenken",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/azarashi_ora/articles/ora-fail-03-tenken"
+    },
+    {
+      "title": "AIを活用したデータ整理で表記ゆれを防ぐ置換ルールの設計手順と最終確認チェックリスト｜8ステップ",
+      "link": "https://zenn.dev/andyailab/articles/fd636e790706af",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/andyailab/articles/fd636e790706af"
+    },
+    {
+      "title": "LT会レポート：個人開発からAI連携まで。作業を任せて、判断に集中する",
+      "link": "https://zenn.dev/program_kitchen/articles/4506224dda72af",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/program_kitchen/articles/4506224dda72af"
+    },
+    {
+      "title": "SNSでよく見る自律型AIエージェント、本当に構築してみた",
+      "link": "https://zenn.dev/wwwave/articles/0d1031e4387871",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/wwwave/articles/0d1031e4387871"
+    },
+    {
+      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+      "link": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice"
+    },
+    {
+      "title": "Agentic AI for Real Estate Brokers in the UAE",
+      "link": "https://zenn.dev/agenticforbiz/articles/25ede2a8c8b623",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/agenticforbiz/articles/25ede2a8c8b623"
+    },
+    {
+      "title": "AI協働：高い目標なんて設定しなくていい。勝手にライバルを決めてみよう。——思考拡張設計の実践",
+      "link": "https://zenn.dev/frb_tamasub/articles/thought-expansion-rival-design",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/frb_tamasub/articles/thought-expansion-rival-design"
+    },
+    {
+      "title": "価格.comに学ぶ、モデル更新でハーネスを見直す",
+      "link": "https://zenn.dev/shintaroamaike/articles/f57150ff47f46d",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/shintaroamaike/articles/f57150ff47f46d"
+    },
+    {
+      "title": "コード0行の非エンジニアがAIと8ヶ月で110万行・テスト約2万個のシステムを破綻させずに育てた4つのルール",
+      "link": "https://zenn.dev/kabu_vibe/articles/5df0af413b7105",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/kabu_vibe/articles/5df0af413b7105"
+    },
+    {
+      "title": "Antigravity Orchestratorを54 PR実測——裏側のモデル比率と、『舐めプ』",
+      "link": "https://zenn.dev/cityth/articles/2026-11-antigravity-orchestrator-bench",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/cityth/articles/2026-11-antigravity-orchestrator-bench"
+    },
+    {
+      "title": "MCPサーバーからスキルを配布してみたら思ったより使いどころが難しかった話",
+      "link": "https://zenn.dev/takeyuwebinc/articles/e90a3c5bffe395",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/takeyuwebinc/articles/e90a3c5bffe395"
+    },
+    {
+      "title": "ChatGPTとCodexの利用枠は12月から共有へ：Instant・Thinkingとトークン計上の違い",
+      "link": "https://zenn.dev/sponge841841/articles/2026-11-24-chatgpt-codex-shared-usage",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/sponge841841/articles/2026-11-24-chatgpt-codex-shared-usage"
+    },
+    {
+      "title": "AI時代の歩き方 2026 ― 実装を手放しても、意外とエンジニアを楽しめていた",
+      "link": "https://zenn.dev/mavericks/articles/fc05ca035fa161",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/mavericks/articles/fc05ca035fa161"
+    },
+    {
+      "title": "1枚の写真から短い動画を作る手順：素材選びから公開前チェックまで",
+      "link": "https://zenn.dev/ainewscenter/articles/b9d171f9973353",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/ainewscenter/articles/b9d171f9973353"
+    },
+    {
+      "title": "AIの「睡眠」は同じ言葉で別物だった――CMU・Google・Anthropicでの記憶の残し方を比較する",
+      "link": "https://zenn.dev/kotakotahiro/articles/8fc24ed316ac41",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/kotakotahiro/articles/8fc24ed316ac41"
+    },
+    {
+      "title": "ローカルLLMを30 tok/sまで速くした最適化の全手順 ― 効いた変更と効かなかった変更",
+      "link": "https://zenn.dev/keithval/articles/glm53-exl3-optimization-30tps",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/keithval/articles/glm53-exl3-optimization-30tps"
+    },
+    {
+      "title": "AIリライト機能を作って、捨てた話",
+      "link": "https://zenn.dev/ryuji_kokawa/articles/10a4fc90c59327",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/ryuji_kokawa/articles/10a4fc90c59327"
+    },
+    {
+      "title": "quantGAIクオンツプラットフォームの更新日記-2026-12-01",
+      "link": "https://zenn.dev/gzh1994/articles/quantg-diary-20261201",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/gzh1994/articles/quantg-diary-20261201"
+    },
+    {
+      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
+      "link": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6"
+    },
+    {
+      "title": "Survey of Agents in E-Commerce",
+      "link": "https://zenn.dev/tuna_takenoko/articles/7c72dcc0147b04",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/tuna_takenoko/articles/7c72dcc0147b04"
+    },
+    {
+      "title": "Strata を自宅で使う PC の選び方――RTX 3060 と借用サーバーの V100 SXM2 の実測",
+      "link": "https://zenn.dev/currnya/articles/strata-home-pc",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/currnya/articles/strata-home-pc"
+    },
+    {
+      "title": "権限を取り消した後、AIの要約とキャッシュは使えるのか？――小さなコードで境界を考える",
+      "link": "https://zenn.dev/atopos/articles/ai-memory-revocation-derived-data",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/atopos/articles/ai-memory-revocation-derived-data"
+    },
+    {
+      "title": "AIメモリの「履歴対応」をどう比較するか：5つの質問と公開ドキュメントの読み方",
+      "link": "https://zenn.dev/atopos/articles/ai-memory-history-evaluation",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/atopos/articles/ai-memory-history-evaluation"
+    },
+    {
+      "title": "Amazon ErgoをBedrockで発表直後に検証 — 実効約390 tok/sと推論ブロックの挙動",
+      "link": "https://zenn.dev/kashiwabaray/articles/e41825114f1dc1",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/kashiwabaray/articles/e41825114f1dc1"
+    },
+    {
+      "title": "AIエージェントのツール呼び出しに上限を付ける：タイムアウト・回数・予算の3層ガード",
+      "link": "https://zenn.dev/aletheia_jp/articles/affbea5a8fa671",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/aletheia_jp/articles/affbea5a8fa671"
+    },
+    {
+      "title": "別AIへの引き継ぎはなぜうまくいかないのか｜実測から作った引き継ぎスキル",
+      "link": "https://zenn.dev/anit/articles/c3904022b0dc1e",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/anit/articles/c3904022b0dc1e"
+    },
+    {
+      "title": "Mac miniを買うかVPSを借りるか、電気代込み3年TCOで損益分岐点を試算",
+      "link": "https://zenn.dev/auto_tool_lab/articles/vps-vs-local-mac-mini-3year-tco-breakeven",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/auto_tool_lab/articles/vps-vs-local-mac-mini-3year-tco-breakeven"
+    },
+    {
+      "title": "AI に書かせる Go のリポジトリで、依存の向きと書き分けを go test で止める",
+      "link": "https://zenn.dev/ryoushi_s/articles/5bcc2c9ba5942a",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/ryoushi_s/articles/5bcc2c9ba5942a"
+    },
+    {
+      "title": "Finatextグループの多様なプロダクトを支える、法人データの収集・統合",
+      "link": "https://zenn.dev/finatext/articles/0414d2795c83c5",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/finatext/articles/0414d2795c83c5"
+    },
+    {
+      "title": "連載の構成を、一次資料から決めるべきか？",
+      "link": "https://zenn.dev/seconddeep/articles/e552d04bf7bfb0",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/seconddeep/articles/e552d04bf7bfb0"
+    },
+    {
+      "title": "閉じた月次は月頭の割り振りの入力にする — 1枚の月次から12月の初期値を写す形",
+      "link": "https://zenn.dev/yukihayama/articles/eigyou-ai-geppo-getsutou-uketori-1gyou",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/yukihayama/articles/eigyou-ai-geppo-getsutou-uketori-1gyou"
+    },
+    {
+      "title": "SCIMとEntraIDについて",
+      "link": "https://zenn.dev/nhdlove/articles/d430bfa1747239",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/nhdlove/articles/d430bfa1747239"
+    },
+    {
+      "title": "大量の対話ログを、どこまで要約すれば記事制作に使えるのか？",
+      "link": "https://zenn.dev/seconddeep/articles/08758271e1381b",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/seconddeep/articles/08758271e1381b"
+    },
+    {
+      "title": "クラウドソーシングで選ばれる提案文をAIと作る手順と案件別アピール文章作成テンプレート【コピペ用プロンプト2本＋5項目チェック】",
+      "link": "https://zenn.dev/andyailab/articles/12939c2ffc240f",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/andyailab/articles/12939c2ffc240f"
+    },
+    {
+      "title": "OpenAI APIの使いすぎを止める設定、どこまで効くのか",
+      "link": "https://zenn.dev/saihu/articles/05173bde49211e",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/saihu/articles/05173bde49211e"
+    },
+    {
+      "title": "Codexのワークフローはどう組むか：2ウィンドウ分担と「収穫」並列",
+      "link": "https://zenn.dev/boluoji/articles/94a3f2bc730ade",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/boluoji/articles/94a3f2bc730ade"
+    },
+    {
+      "title": "【ゆるっとAIセキュリティ #4】自分のPCでAIを動かすなら、まずは「ユーザー」を1つ分けよう",
+      "link": "https://zenn.dev/daphne/articles/ai-pc-what-can-leak",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/daphne/articles/ai-pc-what-can-leak"
+    },
+    {
+      "title": "あなたのAIエージェントは怠けている",
+      "link": "https://zenn.dev/novusedge/articles/168bfa61fb3309",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/novusedge/articles/168bfa61fb3309"
+    },
+    {
+      "title": "ChatGPTの出力をExcel帳簿にそのまま貼る：記帳プロンプトを「TSV固定・断定禁止」で設計した話",
+      "link": "https://zenn.dev/manhourplan/articles/3eae3f95dfb96b",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/manhourplan/articles/3eae3f95dfb96b"
+    },
+    {
+      "title": "月頭の3手順と月末の締めは1枚の月次に収める — 月報の回し方を1枚で確認する形",
+      "link": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-mawashikata-1mai",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-mawashikata-1mai"
+    },
+    {
+      "title": "業務用プロンプトは例題で採点してから直す：分類・要約プロンプトの評価手順",
+      "link": "https://zenn.dev/takahkok0812/articles/599c25b1e5bfb0",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/takahkok0812/articles/599c25b1e5bfb0"
+    },
+    {
+      "title": "Excel関数の組み立てとエラーの直し方をAIに頼む方法｜やりたい集計を言葉で伝えるプロンプト",
+      "link": "https://zenn.dev/kyshepard/articles/4beae03d1dc7b1",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/kyshepard/articles/4beae03d1dc7b1"
+    },
+    {
+      "title": "Excel関数が速くならないのは、関数名から覚えようとしているから",
+      "link": "https://zenn.dev/walnut1681974/articles/a7b626828a0e2b",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/walnut1681974/articles/a7b626828a0e2b"
+    },
+    {
+      "title": "大量のChatGPT対話ログから、どうやって記事を作る？",
+      "link": "https://zenn.dev/seconddeep/articles/ebcd3ad9cd7503",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/seconddeep/articles/ebcd3ad9cd7503"
+    },
+    {
+      "title": "Codex に DeepSeek を55%オフで設定する",
+      "link": "https://zenn.dev/sunsiyuan/articles/deepseek-codex-config",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/sunsiyuan/articles/deepseek-codex-config"
+    },
+    {
+      "title": "AIエージェントに仕事を任せる前に決めること — 指示書・停止条件・検収の実践メモ",
+      "link": "https://zenn.dev/temanashi_kobo/books/40a2c4e1ea0481",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/temanashi_kobo/books/40a2c4e1ea0481"
+    },
+    {
+      "title": "AI画像生成の「手・ポーズ・風の物理矛盾」を根絶する3Dスタジオ『PoseMaker』をGemini Carbonと爆速開発した話",
+      "link": "https://zenn.dev/tokumeishatyo/articles/dcbc27cd11c4b6",
+      "source": "zenn.dev",
+      "norm": "https://zenn.dev/tokumeishatyo/articles/dcbc27cd11c4b6"
+    },
+    {
+      "title": "ディープフェイク検出結果を判定根拠にしてはいけない理由：NIST AI 100-4の指摘と音声クローン・ビデオ認証悪用の事例（技術メモ）",
+      "link": "https://qiita.com/biometric-vision/items/64df09cfd93bbd15cb43",
+      "source": "qiita.com",
+      "norm": "https://qiita.com/biometric-vision/items/64df09cfd93bbd15cb43"
+    },
+    {
+      "title": "【第078回】深夜の巡回も目に優しい！CSSカスタムプロパティ（変数）で実現する完全無彩色のモノクロ＆ダークモード設計",
+      "link": "https://qiita.com/Waipe/items/5c49806dfb314f49f70a",
+      "source": "qiita.com",
+      "norm": "https://qiita.com/waipe/items/5c49806dfb314f49f70a"
+    },
+    {
+      "title": "GPT-6.2 Cyberの早期アクセス、申請するか様子見か｜公式発表を3分で整理",
+      "link": "https://qiita.com/kinamocchi_tech/items/17d2907101f6ba00c306",
+      "source": "qiita.com",
+      "norm": "https://qiita.com/kinamocchi_tech/items/17d2907101f6ba00c306"
+    },
+    {
+      "title": "AIの利用枠が尽きても止めずに切り替える。フェイルオーバーの仕組みを別族のレビューに8回かけた話",
+      "link": "https://qiita.com/KingHAL0/items/2c374d9c90a9e4761f28",
+      "source": "qiita.com",
+      "norm": "https://qiita.com/kinghal0/items/2c374d9c90a9e4761f28"
+    },
+    {
+      "title": "UiPathをLLMで開発する際にトークンを削減ツール作成した",
+      "link": "https://qiita.com/mlab/items/74cf462aaef273a5acdd",
+      "source": "qiita.com",
+      "norm": "https://qiita.com/mlab/items/74cf462aaef273a5acdd"
+    },
+    {
+      "title": "Gemini 4 Hydrogen・Decisions API・Tool Retrieval など Google AI 11月更新まとめ",
+      "link": "https://qiita.com/picnic/items/0d26ec59fba0268ecb5d",
+      "source": "qiita.com",
+      "norm": "https://qiita.com/picnic/items/0d26ec59fba0268ecb5d"
+    }
+  ],
+  "cross_source_links": [
+    {
+      "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+      "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+      "sources": [
+        "b.hatena.ne.jp",
+        "publickey1.jp"
+      ],
+      "count": 2
+    }
+  ],
+  "cross_source_terms": [
+    [
+      "agents",
+      8
+    ],
+    [
+      "google",
+      7
+    ],
+    [
+      "aws",
+      7
+    ],
+    [
+      "anthropic",
+      7
+    ],
+    [
+      "web",
+      6
+    ],
+    [
+      "openai",
+      6
+    ],
+    [
+      "skills",
+      5
+    ],
+    [
+      "amazon",
+      5
+    ],
+    [
+      "engineering",
+      4
+    ],
+    [
+      "guide",
+      4
+    ],
+    [
+      "cloud",
+      4
+    ],
+    [
+      "decisions",
+      4
+    ],
+    [
+      "gemini",
+      4
+    ],
+    [
+      "api",
+      4
+    ],
+    [
+      "dots",
+      4
+    ],
+    [
+      "chatgpt",
+      4
+    ],
+    [
+      "ergo",
+      4
+    ],
+    [
+      "mcp",
+      4
+    ],
+    [
+      "エージェント",
+      4
+    ],
+    [
+      "introducing",
+      3
+    ],
+    [
+      "face",
+      3
+    ],
+    [
+      "build",
+      3
+    ],
+    [
+      "mini",
+      3
+    ],
+    [
+      "agentic",
+      3
+    ],
+    [
+      "frontier",
+      3
+    ],
+    [
+      "takes",
+      3
+    ],
+    [
+      "training",
+      3
+    ],
+    [
+      "software",
+      3
+    ],
+    [
+      "apple",
+      3
+    ],
+    [
+      "search",
+      3
+    ],
+    [
+      "fast",
+      3
+    ],
+    [
+      "tools",
+      3
+    ],
+    [
+      "agent",
+      3
+    ],
+    [
+      "enterprise",
+      3
+    ],
+    [
+      "codex",
+      3
+    ],
+    [
+      "gpt-6.2",
+      3
+    ],
+    [
+      "linux",
+      3
+    ],
+    [
+      "とは",
+      3
+    ],
+    [
+      "claude",
+      3
+    ],
+    [
+      "ntt",
+      3
+    ]
+  ]
+}
