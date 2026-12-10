@@ -1,47 +1,49 @@
-# ネタ帳 2026-12-09
+# ネタ帳 2026-12-10
 
-フィード 30本成功 / 9本失敗　記事 774件
+フィード 30本成功 / 9本失敗　記事 751件
 
 > ここから引用しないこと。リンク先の一次情報にあたって、自分の言葉で書く。
 
 ## 複数の情報源が扱っている記事（取材候補）
 
-- **2媒体** [PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開](https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html)
+- **2媒体** [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+  　`blog.google / hnrss.org`
+- **2媒体** [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
+  　`hnrss.org / openai.com`
+- **2媒体** [「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想](https://www.publickey1.jp/blog/26/aisdlc2026.html)
   　`b.hatena.ne.jp / publickey1.jp`
 - **2媒体** [「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ](https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html)
   　`b.hatena.ne.jp / publickey1.jp`
-- **2媒体** [個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話](https://zenn.dev/harumikun/articles/9b0af8c027cc2d)
-  　`b.hatena.ne.jp / zenn.dev`
 
 ## 複数の情報源が使っている語
 
 | 語 | 情報源の数 |
 |---|---|
-| agents | 8 |
-| claude | 8 |
-| google | 7 |
-| software | 6 |
-| anthropic | 6 |
-| aws | 6 |
-| web | 6 |
-| control | 5 |
+| agents | 10 |
+| openai | 9 |
+| google | 8 |
+| nvidia | 7 |
+| chatgpt | 7 |
+| web | 7 |
+| claude | 7 |
+| coding | 6 |
+| 生成 | 6 |
+| search | 5 |
 | gemini | 5 |
-| openai | 5 |
-| chatgpt | 5 |
-| 生成 | 5 |
-| nvidia | 5 |
+| work | 5 |
+| とは | 5 |
+| ceo | 5 |
+| time | 4 |
 | agent | 4 |
-| training | 4 |
-| search | 4 |
-| transformer | 4 |
-| cost | 4 |
-| engineering | 4 |
-| build | 4 |
-| nano | 4 |
-| banana | 4 |
+| design | 4 |
+| frontier | 4 |
+| llama.cpp | 4 |
+| cloud | 4 |
 | api | 4 |
-| work | 4 |
+| game | 4 |
 | help | 4 |
+| cryptography | 4 |
+| aws | 4 |
 
 ## 新着（情報源ごとに5件まで）
 
@@ -53,109 +55,116 @@
 - [AI人事評価とは？任せてよい工程とメリット・注意点、プロンプト例を解説！](https://ainow.ai/2026/12/04/278589/?utm_source=rss&utm_medium=rss&utm_campaign=ai%25e4%25ba%25ba%25e4%25ba%258b%25e8%25a9%2595%25e4%25be%25a1%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e4%25bb%25bb%25e3%2581%259b%25e3%2581%25a6%25e3%2582%2588%25e3%2581%2584%25e5%25b7%25a5%25e7%25a8%258b%25e3%2581%25a8%25e3%2583%25a1%25e3%2583%25aa%25e3%2583%2583%25e3%2583%2588%25e3%2583%25bb%25e6%25b3%25a8%25e6%2584%258f)
 
 ### atmarkit.itmedia.co.jp
-- [すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html)
-- [使い続けて大丈夫？ レガシーシステムの「見えないリスク」を132項目で診断](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news030.html)
-- [TeamViewerにCVSS 10.0の致命的欠陥 認証不要、遠隔からコード実行の恐れ](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news036.html)
-- [PR： 既存の閉域網を生かしてSASEへ KDDIがPalo Alto Networksと挑むネットワークとセキュリティの「プラットフォーム化」](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news001.html)
-- [生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news025.html)
+- [「PHP 8.2」サポート終了迫る──仕様書もない、担当者もいない“ブラックボックス”システムの守り方を確認](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news044.html)
+- [「ついにペーパー廃止」 情報処理技術者試験が令和8年度からCBT方式に全面移行、何が変わる？](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news058.html)
+- [国税庁サイトが「不審な通信」で停止、確定申告は可能もFAQ閲覧できず e-Tax便乗詐欺にも警戒](https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news025.html)
+- [「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html)
+- [モンベルのWebサイトが停止、約11年分の会員情報など「延べ439万件」が流出](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news048.html)
 
 ### b.hatena.ne.jp
+- [「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想](https://www.publickey1.jp/blog/26/aisdlc2026.html)
+- [マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話 | Forbes JAPAN 公式サイト（フォーブス ジャパン）](https://forbesjapan.com/articles/detail/109541)
+- [2.5ちゃんねる - Muse専用匿名掲示板](https://25ch.jp/)
 - [写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース](https://news.web.nhk/newsweb/na/nd-20261208de88330)
 - [Claude Code で動画編集、何を言えばいいかわかるまでの10か月 - ブログ - 株式会社JADE](https://blog.ja.dev/entry/blog/2026/12/08/claude-code-video-editing)
-- [ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿：朝日新聞](https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html)
-- [作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog](https://tech-blog.tabelog.com/entry/advent-calendar-20261208)
-- [Google、言葉だけでゲームを作れるAI「Pillowfort」公開 日本でも無料](https://japan.cnet.com/article/35255941/)
 
 ### blog.google
+- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)
 - [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
 - [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)
-- [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
-- [The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/)
 
 ### export.arxiv.org
-- [Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy](https://arxiv.org/abs/2612.11759)
-- [Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes](https://arxiv.org/abs/2612.11765)
-- [Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance](https://arxiv.org/abs/2612.11766)
-- [Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking](https://arxiv.org/abs/2612.11771)
-- [Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture](https://arxiv.org/abs/2612.11820)
+- [Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data](https://arxiv.org/abs/2612.13757)
+- [PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting](https://arxiv.org/abs/2612.13758)
+- [Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery](https://arxiv.org/abs/2612.13759)
+- [SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2612.13760)
+- [Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels](https://arxiv.org/abs/2612.13761)
 
 ### github.blog
+- [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/)
+- [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/)
+- [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/)
 - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/)
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
-- [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)
-- [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
-- [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
+
+### hnrss.org
+- [A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
+- [Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)
+- [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8)
+- [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/)
 
 ### huggingface.co
+- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
+- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
 - [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
 - [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
-- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
-- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
-- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
 
 ### news.google.com
 - [Google 画像生成AIの新モデル発表 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5)
-- [Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能（ITmedia NEWS） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1qZW1JTF9aYUpGQXBpQjFVbWp2SjV3SUxrVG5SVDZrZVFWOVZLNE9QUDNiNjdiSy12WFVKZmJZcnpuYXZxVzRDTUlKcm54NWFBRHRyN0h4TzhTWHgzckpMakpzd0hCUDF4UjZoeUsycDlTM2tWVkY2NW5WUGhsbWs?oc=5)
-- [グーグル、画像生成AI「Nano Banana 3」発表 物体を選んで部分編集、背景透過に対応 - ビジネス+IT](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WLVBSazFZb1JjMXNmbk1LWE1QckllWkhaUUxEa2ZScG1OS3JnUF85YUhTOC1FNjZySUJLeE4tb0dQOWtxTnNyeG9MaXktbTNqQjk4?oc=5)
-- [動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較 - GIGAZINE](https://news.google.com/rss/articles/CBMidEFVX3lxTE5KdllBYWdOU0RnWGZ0YU5PSDdYZ1lJejNWeTExSXRzOG5TS2NFMHNNUTVyalVzMmNlLVJIMTZBemxPRlk2b2tnZF9oa3V6VEIzU1NDTzkwTDdmLWs3NngzMmJsSGp6YTNZNkNYQ0FnNWJjbFE3?oc=5)
-- [コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？ - ITmedia](https://news.google.com/rss/articles/CBMickFVX3lxTFBUQ1U5QmxOMDJWM3QxUExuZjlMYTZjQ3BEcloxeEVQSUNpLUd0N3llYmVabUNDbUhQZWMyaTlRSXNUUE9XdDVmYTZaUmc1Z2hMYVdhZjdMa3NGdWhxcm5FZ3FDemg2c3hRMjdCZllYNV9FUQ?oc=5)
+- [グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応 - Impress Watch](https://news.google.com/rss/articles/CBMiZEFVX3lxTE50NXJrVlBYS3ZROV85MHBNUW9Sd1EwOXloREFsS1lrZTBvMVlmM2t5MEU1U0VxbFlHdHI5R25QaUFXS0p4RnNUUTJxTkZvYW84VURlZ3BLMGZDVjl1TFBtSUJLSTA?oc=5)
+- [繰り返し編集対応の画像生成AI「Ideogram 4.6」の重み公開。24GBのGPUで動作（PC Watch） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UV0t4NmpzQUQ2NThtSk9YejNwVjVlZFotM3BFaEVxd2NmYk1rUE5GSVQydURFRkVKWmJXOWhfeEtsajgyd2VWYXI4S0VGTFp6WHZ4Q21kZ0g0aFpPQTgybmpfU3JkNHdneGVSaEttTmtjV1BkR0FGYjZwa2NMZ3c?oc=5)
+- [「気持ち悪い」「不自然」 炎上しない生成AI画像を作るには - 毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PMnR1WjhmRmlGVnRwa2Fkbk00ZGpTbmdnblRBanluOTBxUDhVZVdjRkNJNUYtMzIwaW1leGcxNmdpRE1Ib0c4VjlrM05CVHNVdm5pckdRNTZncEdmdk1hVnZ1MF9FQ2Zv?oc=5)
+- [生成AIを活用した「SNSショート動画講座」【初心者クラス】の参加者を募集します - 写真・画像(1/1) - 西日本新聞me](https://news.google.com/rss/articles/CBMiV0FVX3lxTE50UlM4bGpGZTBDWERzUEFLeEE2RkR5dFNDLXIyX3NEcG5iYThreDQ0blZtRDJoOHhIazRLWDBxWVVRdWFldEpTT3lhWmtQSzdET05GeFpBZw?oc=5)
 
 ### openai.com
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
+- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
+- [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
 - [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
 - [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
-- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
-- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
 
 ### publickey1.jp
+- [「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想](https://www.publickey1.jp/blog/26/aisdlc2026.html)
 - [PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開](https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html)
 - [OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表](https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html)
 - [Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続](https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html)
 - [ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始](https://www.publickey1.jp/blog/26/rexmacwindows.html)
-- [Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に](https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html)
 
 ### qiita.com
-- [Sampling Shot Boundaries When a Single Video Generation Runs 45 Seconds](https://qiita.com/wendyxyz733/items/f2441972c7689bb97263)
-- [EC-CUBE 4.4 のロードマップを読む（α版時点のまとめ）](https://qiita.com/kurozumi/items/43a8c70abc4c00145cfa)
-- [3,130兆トークンが暴くAIの現在地：エージェント79%・単価84%減の衝撃（State of AI, 2026）](https://qiita.com/yangon/items/d37eab67f2ac5f3e53ec)
-- [Museから呼び出せるAI調査ツール5選｜無料・有料20候補から、Web検索と出典を実地検証](https://qiita.com/Mt-yutto/items/850eeed26a99fec85bfc)
-- [AIはどうやって間違いを修正するのか？ ～ LLMの正体を知る25日間・6日目 ～](https://qiita.com/lowgain/items/a1dfffb9278e98508922)
+- [AI同士が取引する経済では、何をもって取引の正当性を保証できるのか？-CoffeeBenchを用いた循環取引・責任管理・運用コストの比較実験-](https://qiita.com/AI_Assurance/items/ef260ced8b2f6610dde6)
+- [AIエージェントに業務を任せるための「実行してよい条件」を考える-認証・権限・実行・監査を接続する形式検証-](https://qiita.com/AI_Assurance/items/c75246f8a9c7959b6fdf)
+- [Claude CodeをAI社員として雇う：Electronデスクトップアプリ「AI社員」の全フェーズ実装記録](https://qiita.com/sorabcjanne1/items/cc37c2e5ca948d2e840e)
+- [エージェントが作業を終えたあと、Google Antigravityは何を返すのか](https://qiita.com/whitemarshall/items/f68b04b439e1b81b2bb8)
+- [便利なはずの「開いているページを自動で読むAI」が牙をむく瞬間。実際に踏んだ小さな罠と実用的な運用ルール](https://qiita.com/Tamane/items/a277262fb9ace48770d1)
 
 ### techcrunch.com
-- [Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)
-- [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
-- [Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/)
-- [Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/)
-- [Making sense of Silicon Valley’s fears of broken web encryption](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/)
+- [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
+- [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
+- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
+- [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
+- [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
 
 ### technologyreview.com
+- [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)
+- [Fraud prevention as a catalyst for growth](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)
+- [The Download: AI maps the world, and reverse game theory](https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/)
 - [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)
 - [Energy Systems for the Future](https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/)
-- [The Download: The retro tech revival and AI’s communication problem](https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/)
-- [Why nostalgia and retro tech went mainstream this year](https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/)
-- [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)
 
 ### theverge.com
-- [Skydance&#8217;s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)
-- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)
-- [Apple’s robot HomeView may launch next year](https://www.theverge.com/tech/1052352/apple-robot-homeview)
-- [Brand-new PS5 games can ship on disc in 2028](https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline)
-- [With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case](https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case)
+- [Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out](https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered)
+- [House House confirms it pulled Untitled Goose Game from Xbox](https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott)
+- [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations)
+- [Dune: Part Three ends the trilogy in breathtaking form](https://www.theverge.com/entertainment/1052942/dune-part-three-review)
+- [Just how shady is Trump’s Nvidia stock?](https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia)
 
 ### wired.jp
-- [AIが生成した数学の証明を、AIで人間にも理解しやすくする試み](https://wired.jp/article/ai-generated-math-problems-humans-fix-it/)
-- [グループチャットという、かけがえのない居場所](https://wired.jp/article/sz-in-praise-of-my-group-chats/)
-- [「Apple HomeView」レビュー：熱心なアップルファン向けのスマートディスプレイ](https://wired.jp/review/apple-homeview-review/)
-- [次なるイノベーションを生む“出会い”の価値：「WIRED Innovation Awards 2026」授賞式レポート](https://wired.jp/article/wired-innovation-awards-2026-ceremony-report/)
-- [藤井太洋書き下ろし小説『大久保セブン』：エピソード3「微笑みの国のハッカー」-1](https://wired.jp/article/taiyo-fujii-okubo-seven-9/)
+- [宇宙ニュートリノはどこから来るのか。アイスキューブの研究者に訊く天文学の未来](https://wired.jp/article/nobel-prize-was-just-the-beginning-origin-of-99-percent-of-cosmic-neutrinos-remains-unknown/)
+- [OpenAIの温室効果ガス排出を巡り、2つの団体が国連に人権侵害を申し立て](https://wired.jp/article/new-human-rights-complaint-targets-openais-emissions/)
+- [AIに取り憑かれたアメリカで始まる〈ポスト・トランプ〉の狂騒劇──「アメリカン・ドッペルゲンガー」by 池田純一#22](https://wired.jp/article/american-doppelganger-22/)
+- [ジェンスン・ファンの騒動と社会へのインパクト：2026年11月に最も読まれた10本のストーリー](https://wired.jp/article/10-most-read-stories-november-2026/)
+- [ナンシー・グレース・ローマン宇宙望遠鏡の画像が初公開、広大な宇宙を鮮明かつ高速で捉える実力が見えた](https://wired.jp/article/nasa-roman-space-telescope-first-images/)
 
 ### xtech.nikkei.com
-- [アクセンチュア総合1位、「ITエンジニアが成長できる企業調査」初の結果](https://xtech.nikkei.com/atcl/nxt/news/24/03489/)
-- [三菱UFJ銀行、エージェンティックコマース分野で7社協業 NTTデータなど](https://xtech.nikkei.com/atcl/nxt/column/18/00001/12223/)
-- [AI前提へと「転生」 データや費用に注意](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/113000583/113000003/)
-- [人が命じてAIが処理 外観も操作感も一新](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/113000583/113000002/)
-- [ITフリーランス活用実態 「今後も増やしたい」が7割超](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600010/113000239/)
+- [富士通、AI基盤の売り上げを35年度に1.5兆円へ 独自LLM技術のPHOTON投入](https://xtech.nikkei.com/atcl/nxt/column/18/00001/12224/)
+- [国税庁Webサイトが公開停止、「不審な通信を検知」で e-Tax送信は影響なし](https://xtech.nikkei.com/atcl/nxt/news/24/03503/)
+- [Microsoft 365で世界規模の障害 被害企業は年内に補償の申請を](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001535/)
+- [無印、カード番号109万件流出恐れ 発行会社が削除を依頼も実行せず](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001537/)
+- [Webサーバーソフト「nginx」 危険な脆弱性、複数組織がAIで発見](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001534/)
 
 ### yoshikazunomori.com
 - [シャドーAIとは？中小企業が知るべきリスクと禁止しない対策](https://yoshikazunomori.com/blog/digitalmarketing/shadow-ai/)
@@ -165,8 +174,8 @@
 - [年末年始休業のお知らせ（2026年～2027年）](https://yoshikazunomori.com/news/news-notice-of-new-years-holiday-closure_2026/)
 
 ### zenn.dev
-- [その API キー、エージェントに読まれてない？](https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy)
-- [AIの速さに人が追いつかない中で、新規プロダクト開発チームが試したこと](https://zenn.dev/cscloud_blog/articles/cab1815c105b39)
-- [「検証環境は1つで足りる」を撤回した — 課題ごとに作って消すプレビュー環境](https://zenn.dev/stock_inc/articles/per-issue-preview-environments)
-- [QAの現場にAIのチームができるまで #2 AIたちの取りまとめ役を作ったら、Slackに住みついた](https://zenn.dev/deepgroove_blog/articles/4df0cde432ae03)
-- [【MindMeister救出｜前編】3,000ノードで復元画面がフリーズ＆サーバーもエラー墜落——履歴データ解析で原因を特定した話](https://zenn.dev/df_blogger/articles/mindmeister-massive-nodes-api-bypass)
+- [AIのミスを5か月で55件記録してわかった「AIが間違える型」](https://zenn.dev/deepgroove_blog/articles/86d587e8fac074)
+- [Three boundaries in AI era](https://zenn.dev/team_soda/articles/d7aec330651b1b)
+- [マクロってClaude Codeで編集できるの？ ── AI活用によるマクロ開発](https://zenn.dev/upgradetech/articles/c4e757a47af66e)
+- [magnitudeとllama.cppをCPU4コア・同一条件で比較。生成はllama.cpp、プロンプト処理はmagnitudeが速い](https://zenn.dev/matsushima_a/articles/day-071-magnitude-llamacpp-cpu-benchmark)
+- [AI住人が「木曜なのに火曜と言う」バグを潰し、毎朝6人分の投稿を編集デスクが検閲する箱庭SNS『Hako』の裏側](https://zenn.dev/miyawakidai/articles/ba4d01d567d9ac)
